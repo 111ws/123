@@ -1,0 +1,239 @@
+<INDIVIDUAL>
+<ID>subject3616</ID>
+<WRITING>
+<TITLE> Who led the Jews through a semi permeable membrane? </TITLE>
+<DATE> 2018-05-02 12:28:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Osmoses  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> What's the capital of Greece? </TITLE>
+<DATE> 2018-05-01 09:06:44 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> About 5 euros. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-05-01 08:40:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> And you can get some now for the low low price of 1... 3 gold pieces. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-30 19:23:19 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> $4.99 with a sense of pride and accomplishment. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> A new take on the classical elements. </TITLE>
+<DATE> 2018-04-22 23:15:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-02 02:15:15 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I know right?
+I think it's working anyway, it's only been 10 days and I've gained the power of mind control. Using it to brainwash numerous Nigerian princes into giving me millions. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-02 02:13:34 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'd rather just have the superpowers </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-01 17:37:39 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Because some people on the internet told me that I can fly and gain laser vision. Just by not jacking off for 30 days. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-23 17:29:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> What's the difference in print quality like between them? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-23 14:52:47 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Hi. I'm living in the UK, and am looking to upgrade my current printer (one of the dirt cheap Chinese i3 knockoff kits).
+My budget is 500, but I'm willing to go a bit over for a better option. I'm pretty happy to build from a kit or do any modifications (kit might actually be preferable, I need a new project).
+I'm mostly planning to print board game and table top stuff. Miniatures, terrain etc. Maybe some costume and prop type bits. As well as articulated components. 
+Things that are an ideal bonus would be auto bed levelling and ability to print with more exotic filaments. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> First successful print on my reprap i3. Sadly it was meant to articulate, but the segments fused together. </TITLE>
+<DATE> 2018-02-11 15:15:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-30 00:38:48 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thanks, I'll try printing at a lower temperature.
+I thought that it might have been too cold, since it seemed to be struggling a bit. Instead of coming out smooth it sometimes stopped for a moment then spurted. Could too high a temperature also cause That? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Troubleshooting request- inconsistent extrusion and Blobby print. </TITLE>
+<DATE> 2018-01-30 00:23:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Hi guys,
+I've been trying to get my reprap prusa to work. And sadly this has been my most successful print so far, I was wondering if any of you could help with this.
+
+https://imgur.com/gallery/NvdIR
+Meant to be a 20mm calibration cube.
+PLA 210C 
+30mm/sec
+0.1mm layer thickness
+
+When I'm trying to print, the extrusion rate seems inconsistent. Sometimes it seems to not extruder at all for a short section.
+This resulted in Bobby peaks, especially at the infill. As well as some gaps in the walls.
+(The offset top third of the cube wasn't a problem with the printer, my gf knocked it mid print)
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Prusa i3 doesn't print continuously. It only extruded some of the time so I end up with gaps and blobs. And there's never enough model to print on after a few layers. What could I do about this? </TITLE>
+<DATE> 2018-01-24 23:32:08 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-22 18:32:04 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> It turned out the problem was caused by a gap between the heat sink and block that I couldn't see when it was assembled. I've fixed it with a shim and some more thermal paste, and the problem no longer happens.
+However the printer barely extruded now. Do you think I need to increase the temperature? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-20 23:21:29 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I've flipped the heatsink and added thermal paste. But the problem has happened again. Any suggestions? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-20 19:48:44 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thanks, in my defence the instructions were all in Chinese. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Troubleshooting request. Mid print the filament "mushrooms out" at the entrance to the feeder and gets stuck. </TITLE>
+<DATE> 2018-01-20 19:28:34 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Pictures of the issue:
+https://i.imgur.com/PgxrrhV.jpg
+
+Hi guys, I've recently got my printer (prusa i3 kit) with help from tuh-MAH-tohSauce on here. But while doing a test print I've ran into another issue.
+
+After a layer or two of printing, the extruder stops extruding and starts to make clicking noises occasionally. When I had a look at it I'd noticed that the filament had mushroomed out in the gap between the extruder and feeder tube and jammed the extruder. Any ideas how I can fix this issue. 
+
+Material: PLA
+Temp- 210
+Speed- 60mm/s
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-22 13:45:00 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The extruder motor itself is fine, I tested that before I had first posted. If it's a driver that is bad, is there a way to fix/replace it, or will I need a whole new board? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-22 01:32:57 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> No, the X, Y and Z axis all work exactly as they should. Either driving them manually from the LCD screen or when trying to print something. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-21 16:26:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> https://i.imgur.com/58FEAFb.jpg
+I have tried the extruder motor in both of the free positions. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-20 17:41:33 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thanks for the reply.
+Even at 250C I was unable to get the motor to move. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Troubleshooting request- Prusa I3 kit won't extrude </TITLE>
+<DATE> 2017-12-20 15:45:16 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Hi Guys,
+
+I was wondering if any of you could help me with a problem I'm having. I'm new to 3d printing and got one of the reprap I3 kits off of ebay (was a pretty cheap one, all the instructions were in chinese). After managing to build it, I tried to do my first print.
+
+The X,Y,Z movement seemed to work fine, and the print head traced out the outline of the print just fine, but it wouldn't extrude the filament, the motor didn't even try to move. I have since checked the extruder motor with a different input and the motor is fine. The extruder also gets up to temperature without a problem, and I can quite easily push the filament through manually.
+
+I've had a little bit of a look round, and couldn't find a fix to this. I'd appreciate it if any of you could help me out. Thanks. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-31 23:21:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Hi, just found this board.
+I've been training for 2 weeks now, first time i've really done anything gym related so apologies if anything I say sounds stupid. I got a workout from one of the trainers at the gym i've joined and would appreciate some feedback/advice on it. Especially with regards to adding weight, wasn't given advice on how/when to do that so i've just been adding 2.5kg if i didnt struggle too much with the previous workout. 
+
+I'm 5"10, 105kg. Goals are general strength and to look a bit better.
+
+3 times a week, last set always as many reps as possible
+    Chest press machine - 83kg 3x5 
+    Barbell row - 65kg 3x5 
+    Overhead press - 45kg 3x5 
+    squats - 75kg 3x5
+    deadlift - 110kg 1x(as many as possible but at least 5)
+    lateral raise to front raise - 5kg 3x10
+    lat pulldown - 50kg 3x10 (move to pullups when i can do them)
+
+
+
+
+
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-12-20 14:52:49 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Since i was smoking I'm assuming that I dropped an ember on myself at some point.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> TIFU By not realising that I was on fire </TITLE>
+<DATE> 2015-12-20 05:11:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> So, this evening I was at the pub, sitting in the beer garden chatting to some friends and having a smoke. At some point i noticed that the back of my ankle was feeling quite sore. I reasoned that it was probably the start of a blister since I had been walking around all day and my boots kind of need replacing. 
+I shifted my foot a liitle to try and make it more comfortable, and continued my conversation. After a good 5 minutes or so it was still bothering me, so i reached down to adjust the back of my boots, and noticed that it was very hot around my feet. 
+Looking down I saw an orange glow, and a hole the size of my hand in the leg of my jeans, smoldering away. Cue a semi frantic beating of the back of my ankle to try and put my leg out, which attracted the attention of a nearby table and the considerable amusement of my friends. Luckily there was no serious damage done, but now I need new jeans and new boots.
+
+TL:DR - Set myself on fire in a pub, and didnt notice for 5 minutes </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-09-26 18:48:09 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thanks for the answers. I ended up getting an eva foam version of the cardboard 2.0. Should arrive in a few days. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-09-25 17:46:12 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm not a fresher (entering 4th year), but might be interested in this. The link doesn't work though, is there anywhere else that I can find out more? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Recommend a first time headset </TITLE>
+<DATE> 2015-09-25 17:28:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Hello. I am a complete beginner to virtual reality, and am looking to give it a try. I have seen loads of different headsets and have heard quite bad things about most of the plastic ones (apart from the ones too pricey for me).
+So, what would you recommend that i start off by buying?
+It would have to be large enough to accommodate a Galaxy note 2, and my budget is up to 20.
+Thanks
+ </TEXT>
+</WRITING>
+</INDIVIDUAL>

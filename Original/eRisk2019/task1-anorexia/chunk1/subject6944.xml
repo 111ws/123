@@ -1,0 +1,135 @@
+<INDIVIDUAL>
+<ID>subject6944</ID>
+<WRITING>
+<TITLE> Snow Patrol - What If This Is All The Love You Ever Get? [Ballad] 2018 </TITLE>
+<DATE> 2018-05-03 13:13:14 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Paul Westerberg - Love Untold [Rock] </TITLE>
+<DATE> 2018-04-19 13:18:43 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-04 18:08:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Most of it's quite simple and intuitive.  Having a plan for terminating staff accounts is important, knowing what to do for e-compliance holds etc.  Also, find out if they are using Azure Premium for things like password-write-back, SSO or MDM via Intune would be helpful. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-16 16:02:18 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Manchester, UK </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-14 15:24:39 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> So long story short, after 2 torturous support sessions with a MS support tech, they cannot do this.  The only solution she could some up with was changing the site settings so that all shares required my approval.  No thank you.  
+
+The only way to accomplish this is to have the students in a different TLD, then external sharing setting will work.  My solution, not theirs.   </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-12 14:00:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Will do. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-08 20:41:14 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thanks!  I will probably have to open a support ticket to see what wisdom MS may have about this. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Can I exclude a sub-domain from OneDrive sharing? </TITLE>
+<DATE> 2018-02-08 14:37:40 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> We have subdomain for our high school students (students.ourdomain.com).  It occurred to me that staff could accidentally share a document with a student.  Is there a way to exclude the subdomain from OneDrive sharing?  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-24 13:15:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> We have a 16 acre campus with 9 buildings and an Avaya IPO.  We installed a [Bogen GS250](https://www.bogen.com/products/pdfs/mixerampspdfs/GS250s.pdf) and about 6 exterior speakers.  It connects up to an analog port. Speakers connect to an available phone pair in each building.  Would recommend.    </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Lightning Seeds - Perfect </TITLE>
+<DATE> 2017-12-22 12:59:51 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-08 15:00:12 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yes, you need a USB or firewire/thunderbolt interface.  I like the Focurite Scarlett.  Get one that comes with recording software.
+Also, join /r/wearethemusicmakers
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-09-14 13:24:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Security groups are only in our on-prem AD.  Student accounts are in the cloud only.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-09-14 13:23:56 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> We have a hybrid setup with on-premise AD, but one-way sync to O365.  We only use security groups for access to local network resources.  All of my O365 groups are just distribution groups.  What I'm leaning towards doing is just creating new security groups exclusively for Sharepoint access control. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Any way to deny access to a site collection for a sub-domain? </TITLE>
+<DATE> 2017-09-13 19:55:48 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> First, forgive my ignorance, I am not a trained Sharepoint Admin but have inherited this task with my O365 duties.  We would like to deny access to all of our Sharepoint sites to our student sub-domain.  So, i.e., we have spedschool.org and students.spedschool.org domains in our tenant.   We didn't think about access to Sharepoint much until we recently installed a 3rd party portal/intranet, and would like to keep the students from having access to this (or any Sharepoint sites for the time being).  I tried adding the students sub domain to the  "don't allow sharing for users from these blocked domains" list but that didn't work.  Access to the sites is group based and uses an "Everyone except external users" group to allow access for most contribute-level users.  Is there a way to create a "no access" group for Sharepoint that I could put all the student account in?  I haven't been able to find a way.    </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-17 17:42:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yes, was down for us this morning.  We are replacing them in another week. :) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-14 14:17:06 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thanks for this link!  I had a feeling it was another unannounced ~~bug~~ "feature". </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Anyone else's customized branding stop working? </TITLE>
+<DATE> 2017-04-13 18:44:08 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Our customized branding stopped working a couple of day ago.  Is this happening to anyone else?  I uploaded a new login page image on Monday and it displayed until Wednesday when all of a sudden it reverted back to the default MS image.  I tried removing the existing image and re-uploading my custom image (meets all stated parameters) but we're still seeing the MS default image.  Not a big deal, but were a non-profit org and our CEO does not like corporate branding.  Not they type of thing I want to open a support ticket for, so I was hoping it was a known issue.  Not seeing any service bulletins about it either. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Any way to Publish an O365 Calendar on my Sharepoint Site? </TITLE>
+<DATE> 2017-01-27 13:22:19 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Our Organization has a "master" events calendar.  It's actually the calendar of an O365 Group called Agency Calendar.  This gives us the ability to invite staff and reserve rooms for, for example, training refreshers.  We are now setting up a Sharepoint Intranet and would like to have this calendar displayed on the site, but everything I'm reading seems to say that it's not possible, I can only setup a separate, Sharepoint calendar that would be disconnected from our Public Address Book.  Does anyone know a way to do this?  Is there a way to overlay the O365 calendar on the Sharepoint calendar?  I am not the/a developer, I am just trying to help find a solution.  Thanks! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-11 13:26:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Glad that my Manager supports the "IT does not support staff's personal devices" rule.   </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-12-07 21:02:33 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Chat Noir](http://www.gamedesign.jp/flash/chatnoir/chatnoir.html)
+
+Catch a cat. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-10-21 18:57:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yes.  ~300 employees, 2 locations.  2 large automated conference spaces and 4 small conference rooms.  Most annoying thing for me is when staff book these rooms for meetings that don't require A/V, so we have to schlep portable projectors, laptops and screens to set non-conference rooms for conferences. </TEXT>
+</WRITING>
+</INDIVIDUAL>

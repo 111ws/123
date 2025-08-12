@@ -1,0 +1,1578 @@
+<INDIVIDUAL>
+<ID>subject3563</ID>
+<WRITING>
+<TITLE> What do historians/classicists think of Stephen Frys Mythos? </TITLE>
+<DATE> 2018-05-02 00:27:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Ive just finished reading it and found it engaging and fascinating. However, its very clear that Fry took a lot of licence when retelling many of the myths and Im wondering what the reaction, if any, from academics in the area has been.
+
+Bonus question: is there a standard curriculum for those interested in learning more of the Greek myths? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Javascript Challenge sometimes breaks API requests </TITLE>
+<DATE> 2018-04-23 10:50:17 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> We have enabled the Javascript Challenge Access Rule for all users on our domain and set our Security Level to 'Medium'.
+
+When a user visits our web-app for the first time, they get the javascript challenge page and then redirected to the application, after that everything works as expected. Our web-app makes AJAX/fetch requests to our API server (on the same domain, also through Cloudflare). We've noticed that when a user changes IP address but hasn't closed the browser window, the API requests start failing and the response appears to be the Javascript Challenge page.
+
+I understand why this is happening, but am wondering if there is a setting I can flip in Cloudflare or how people have worked around this. Is there a response code we can catch that forces a page refresh or something else? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-03 02:16:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Ah yes, conditional routing with routers should work. Thanks for the response! We use terraform to orchestrate our infra and it doesnt yet (as far as I can see) support web workers but thats not a massive manual step to do. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-28 12:43:06 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Do Samsung/Google have your back when the FBI come knocking? iPhones are the new blackberries when it comes to privacy. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Can you route to different origins based on the URL path? </TITLE>
+<DATE> 2018-02-27 13:50:29 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I am migrating from using a self-managed NGINX instance for load balancing, SSL termination and path based routing (app.example.com - files, app.example.com/api/* - upstream api services) to using S3 to host the client and a load balancer to route api requests to an auto-scaling group of ec2 instances.
+
+One advantage of path based routing in NGINX was that the domain for the client and api was identical meaning I did not have to worry about CORS headers on the api calls. I have multiple application environments and would like to avoid having an api service needing to know its own environment (adding the CORS headers manually).
+
+Im wondering if there is a way to have Cloudflare route to different origins based on the path, e.g. app.example.com - S3, app.example.com/api/* to and IP address. I found this [recent blog post](https://support.cloudflare.com/hc/en-us/articles/206190798-Using-Resolve-Override-in-Page-Rules) about using resolve overrides in page rules but this is only available to enterprise users.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-27 13:22:12 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thats exactly what I was after, thanks again. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-26 23:36:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thanks! Do you have a link to docs or blogs that explain some of this? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> How to have web-frontend (in S3) and api (in EC2 behind ALB) on the same domain? </TITLE>
+<DATE> 2018-02-26 22:46:26 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Am migrating from using a self-managed NGINX instance for load balancing, SSL termination and path based routing (app.example.com - files, app.example.com/api/* - upstream api services) to using S3 to host the client and an Application Load Balancer to route api requests to an auto-scaling group.
+
+One advantage of path based routing in NGINX was that the domain for the client and api was identical meaning I did not have to worry about CORS headers on the api calls. I have multiple application environments and would like to avoid having an api service needing to know its own environment (adding the CORS headers manually).
+
+Im using Cloudflare for DNS (and all the other benefits) which limits how much use Route53 can be for me. Cloudflare supports [resolve overrides in page rules](https://support.cloudflare.com/hc/en-us/articles/206190798-Using-Resolve-Override-in-Page-Rules) but its only available to enterprise customers.
+
+Ive looked through the ALB docs and cant see a way for it to target S3. CloudFront looks like it may be able to help but the docs arent making it clear to me. I figure this is a pretty standard setup for a basic 3 tier web-app but cant find any blogs about it either. Help much appreciated! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Some people have hated Robert Doyle for a very long time... </TITLE>
+<DATE> 2018-02-05 14:05:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-17 01:24:38 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Youre not alone my friend, literally doing the same as I write this. Ive told several people that I do it this way and Id say 20% have admitted they do the same,  25% say they go topless and the rest think Im weird </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-11 12:23:09 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> When describing people as sour or bitter they kind of do mean the same thing. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Question: if Bitcoin replaces fiat and everyone becomes their own bank, who will lend people money for things like home loans? </TITLE>
+<DATE> 2018-01-10 21:31:54 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Up front, Im not a fan of banks at all but I also wouldnt have been able to buy a house unless the bank lent me 80% of the money to do so. The banks here are also regulated such that the amount they can loan is tied to the amount they have stored in savings. So who replaces these non-existent banks when we all store our money and trade from our crypto wallets? 
+
+Side note: Here in Australia, were about to have a royal commission into the banking sector and not that anyone here needs to be convinced this is a good thing but heres a guardian article that has a summary of a bunch of dodgy shit the banks have been up to recently: https://www.theguardian.com/australia-news/ng-interactive/2016/apr/29/timeline-banking-scandals-in-australia-since-2009 </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> I wonder what song the No campaign played yesterday? </TITLE>
+<DATE> 2017-11-16 04:40:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-10-17 23:55:13 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yep, its called [Reaction Formation](https://en.wikipedia.org/wiki/Reaction_formation) and you might struggle to find a better example than this. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-06-05 20:23:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> So true, we gotta make this thing a currency eventually </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-05-29 02:37:00 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Nope, three coins. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-05-11 08:22:59 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Microsoft Office - anyone that needs this will not like Ubuntu. And before you tell me that Libre office is great (I already think it is) here is along list of feature differences between Libre Office and Microsoft Office apps: https://wiki.documentfoundation.org/Feature_Comparison:_LibreOffice_-_Microsoft_Office#Word_processors:_LibreOffice_Writer_vs._Microsoft_Word </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-23 01:44:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> That's honestly a better ending than Westworld. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-19 02:41:59 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Do you have a source for point two? Generally curious because it seems like a perfect system for laundering money. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-19 00:03:47 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Same problem in Australia the "Liberal" party is the economically and socially conservative party (tax breaks for companies and no equal marriage rights kinda thing). Common in political chat to hear people say "small-L-liberal" and "big-L-liberal" to distinguish the two. The colours in the US system also make more sense now, our "workers party" is red which made sense for the obvious reason and I thought it was bizarre that it was the opposite in the US but I guess it wasn't always like that. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Looking forward to this album dropping. </TITLE>
+<DATE> 2016-12-06 00:13:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-11-08 11:17:25 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Anyone else think Peter Dutton might actually think that "Carpenter" is spelt with a "K"? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-10-21 20:35:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Mostly agree with all this but don't believe that Pilger's Utopia is an accurate or fair reflection of life in Aboriginal communities.
+
+http://www.alicespringsnews.com.au/2014/01/27/pilgers-polemic-wide-of-the-mark-on-australia-and-aborigines/ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-08-29 02:18:02 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Try the docker version manager: https://github.com/getcarina/dvm </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-08-14 04:51:17 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> You're actually right... It was the CIA _
+
+https://www.crikey.com.au/2015/11/25/rundle-proving-the-cia-backed-conspiracy-that-brought-down-whitlam/ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-08-14 04:46:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I didn't say that the queen or monarchy were directly involved in the dismissal. The last vote for a republic was widely understood to give the PM the power to dismiss the president. From John Howard's statement in support of the "No" case: "Under the proposed republic, the president can be summarily dismissed by the Prime Minister by notice in writing at any time without reason or appeal." So voting for the republic was also considered a vote to remove the ability for anyone to sack the PM. Even though it's unthinkable for the following to occur, if the Queen called the Governor General tomorrow and asked him to dismiss the PM, we could be in a bit of crisis. Voting for the republic is one way to avoid these sorts of crises. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-08-14 03:30:15 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I wonder if that has anything to do with under 30's not having lived through Whitlam's sacking. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> As true today as it was when written in 1999: "It is the left which swallows the soft promises of Clinton and the right that demands and gets hard guarantees." -- Christopher Hitchens, Nobody Left to Lie To: The Triangulations of William Jefferson Clinton. </TITLE>
+<DATE> 2016-05-05 01:43:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [removed] </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-01-11 17:39:37 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Do you ever log into a computer you don't own from somewhere that isn't your house, say like when you're travelling? The phone comment was because I assumed you had a phone with 1Password installed and synced so you could access passwords remotely. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-01-11 16:50:47 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Unsure if sarcasm but that means that if you're not at home and your phone battery is dead / you lose your phone you actually just can't login to anything.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-01-11 08:12:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> You should probably also remember your email password so you can reset your password in the event that you have no access to 1Password. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-12-08 06:56:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I actually think the Microsoft Outlook app (they bought a smaller app and rebranded it) is pretty good. Though I recall reading a pretty scary blog post about how they were doing something dodgy with saving passwords or certificates or something (on mobile but source definitely needed). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-12-08 04:05:53 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I've loved Mailbox ever since I was 507,833 in the queue for using it. Sad to see it go, I've tried Inbox, Spark and Microsoft Outlook (iOS) but always gone home to Mailbox. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-11-25 03:09:41 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Must be it. "All these matters" = "All these matters where there isn't enough money for politicians to care about". </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-11-24 13:48:41 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> It doesn't seem that animal welfare comes first with respect to horse racing. Four Melbourne Cup horses dead in the previous three years. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-11-20 07:27:08 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Can you add iOS / mobile thumbnails please, I'd like to add this to my home screen. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-09-15 15:54:40 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yep, that's it! Thanks.
+
+Solved! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> [TOMT][Song] What is this jazzy, swing tune that my friend stumbled across when playing around on his guitar? </TITLE>
+<DATE> 2015-09-15 15:02:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> We at first thought it might by 'Rock Lobster' by the B52s but realised not after we listened to it. Anyway, reddit, what is this song?! https://clyp.it/3zxvvqn3 </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-08-23 14:20:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah and my dick is designed to remove other dudes semen from inside a vagina. I guess I'm "meant to be" having sex with chicks right after some other dude. Probably because consent didn't mean shit evolution was shaping our dicks. We want to be doing everything evolution meant us to, we all better start raping more.
+
+Source: http://news.bbc.co.uk/2/hi/health/3128753.stm </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-08-23 11:05:24 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> "Meant to be". The fuck? Were we meant to go to the moon?  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-07-09 08:29:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I can't count how many times got reflog has saved me. I'm surprised how few people know/use it. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Learning French and just got up to plurals... </TITLE>
+<DATE> 2015-06-13 03:06:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-05-31 06:28:54 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> By hosting I meant DNS hosting rather than VPS hosting. I use Digital Ocean for all my VPS needs :)
+
+Edit: PS. Thanks for the answer. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-05-25 15:45:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I really mean this in a nice way but I think you might be getting ahead of yourself a bit here and it sounds like you've got a little bit more learning to do before you start making things. I'm normally a big proponent of learning by making something but there is a baseline of knowledge required before you get on this path. Good luck!  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-05-06 06:32:45 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> My favourite at the moment is when I've put my phone onto the charger next to my bed and gone to sleep, remembering a few minutes later that I didn't set an alarm and just saying, "Hey Siri wake me at 8". </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-04-19 02:17:48 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> What were you expecting? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-04-19 02:07:10 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> My friends parents are farmers and saw silence of the lambs expecting it to be a story set on a sheep farm. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> What movie did you see only knowing the title that turned out to be completely different to what you expected? </TITLE>
+<DATE> 2015-04-19 02:06:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-02-24 15:23:11 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> That's was actually fucking interesting. I love it when programmers complain about something and invariably a smarter programmer has devised it and can give a strong and logical answer. I'm also supremely guilty of this... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-02-22 23:59:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I work with a guy that thought the, 'to a hammer, everything looks like a nail' was from Brad Pitt in World War Z and every time he brings it up he references the movie. I haven't the heart to tell him and I kinda enjoy it. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-02-11 15:48:56 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> BREAKING NEWS: QLD number of informal votes scales perfectly with population growth!
+
+Jesus, I thought the ABC was better than this. On a phone so links are too hard but I just did some numbers:
+
+year | population | informals | informal/pop 
+2012 | 4,560,059 | 53,797 | 0.01179
+2015 | 4,766,788 | 56,100 | 0.01176
+
+It's actually scary how linear those numbers are.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-02-11 15:01:12 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah she's always on point. One minor performance can't make a movie for me though. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-02-11 15:00:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I think it's in a different vein to those films, see the top comment above with the link to an analysis of the film. I do think, though, that had the director not been critically acclaimed, it could very well have been viewed as gory, high-concept film like those you mention. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-02-11 14:58:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> You're right, I watched the video in the top comment and think I had equated the global warming stuff with the class-system/warfare theme (it's really more than a theme, it's basically the whole movie).
+
+Otherwise we disagree on the performances: I thought it was mostly (perhaps intentionally) over-acted, the concept got old real fast, the pace was unsettling and didn't allow for any character arcs.
+
+I completely get that it's a subjective thing, I've just rarely found myself so at odds with the majority and wanted convincing. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-02-11 14:55:09 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> It was a little bit too obvious that Evan's was going to "succeed" (I get that in the end his efforts were in vein) which took away a lot of the suspense before the final act. I felt it a bit when his mate died but didn't care for basically anyone else. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-02-11 14:53:24 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I hate to be defending the movie here but I think when you've got a film that's so candid in it's symbolism, you need to forgive plot holes like the ones you point out. Specifically, the train working while everything else is frozen doesn't matter, the point is that the world has found itself trapped in a tiered society. Similarly, the moving through the train thing doesn't happen, because moving through the class system is so difficult and rare. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-02-11 14:49:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This was really good and certainly made me appreciate some of the more subtle themes (though I'm going to be annoying and say that at times, I thought the narrator was doing the high school english teacher thing and seeing connections and analogy that wasn't there). And to be even more annoying, I still think a bunch of people really liked this movie without picking up any of the stuff from this vid. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-02-11 14:39:13 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> In super high-concept films or those where the symbolism is sufficiently high I give plot holes a pass. For me, the whole "here's something interesting about if we all lived on a train" piece got old fast. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-02-11 14:37:25 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I think you're getting downvoted for saying you didn't like GotG. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Snowpiercer rant. </TITLE>
+<DATE> 2015-02-11 13:12:04 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This has been brewing in me for a while now but I can't be the only person that feels this way: Snowpiercer is one of the worst movies I've ever seen. I don't understand how it's got a 95 on rotten tomatoes and 84 on meta critic. Even my friends that I saw the movie with thought it was great.
+
+I found the story to be both literally and figuratively one dimensional, the acting overdone and the "twist" anti-climactic. The excessive violence was meaningless because you weren't attached to any of the characters. Then there was the completely unsubtle overtones about global warming. Technically, I didn't think there was anything to write home about either. There were no shots I thought were particularly powerful, the soundtrack didn't add much and writing about it a few months later, I can honestly say it was forgettable.
+
+So what is it? Please can someone explain why this is considered a good movie? 
+
+Edit: when I said global warming above I meant class warfare.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-01-29 17:01:41 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Denzel Washington has made a genre out of that character: ex-cia/cop/guy-with-a-gun that's the smartest man in the room and got nothing to lose. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-01-17 06:40:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> What are the advantages over AdBlocker and ABP? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-01-03 13:37:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Fantastic premise, terrible execution. I'd be fairly happy if they remade it with a better plot. I also like a bunch of the actors in it but thought they were particularly bad in it. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-12-26 14:23:16 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I've been looking into this myself and have settled with trying https://modulus.io they are reasonably priced, will handle all the scaling in the event that I need to and have some handy looking plugins. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-12-08 04:10:39 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This is kinda why they have up votes... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-07-22 19:28:12 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Did you see Lord of the Rings? Please now prove that didn't happen. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-07-22 19:26:27 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Fuck I feel sorry for whoever taught you probability. Evidence needs to be verified and weighted, the burden of proof isn't a scale that you can dump anything on and call it "evidence". </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-07-22 19:04:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> * your salary depends on it
+* the people that funded your campaign's salary depends on it
+* you generally have no regard for empirical evidence and the scientific method (you may be a moron)
+* you feel guilty and it's easier to deny it than deal with the guilt
+* you're selfish and don't care about anything beyond your lifespan
+
+Notably not on this list: you carefully considered the evidence of almost 100% of the worlds climate scientists and were able to show how they were wrong.
+
+There's also a large and growing group of "deniers" that don't actually deny that climate change is happening but instead argue that a majority of greenhouses gases are produced by nature and ignore that we are big player in tipping the equilibrium in the wrong direction. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-07-22 16:03:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Haha, good point. I guess my problem with this comic and more generally with the Israel/Palestine coverage is that people take sides at all. I'm pretty comfortable thinking that both sides are doing horrible things by killing and trying to kill civilians of the other side and just because one is better at it i don't think that makes them any worse. Any form of historical who-fired-the-first-shot is also a waste of time. I do question whether Hamas really cares about the Palestinian people. Surely if they did then they wouldn't provoke someone with a long history of (arguably) disproportional responses. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-07-22 11:12:20 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Your comparing a current political charter of a governing body with an ancient religious text which is fine if you want to also throw Christianity under the bus. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-07-21 17:31:45 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Not sure it's a shark jump but it's definitely a one-sided simplification of something far more complicated. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-07-14 11:43:41 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Another big feature actor going to TV... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-07-14 11:41:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> he's turning into Terry Richardson </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-07-08 18:27:13 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The "how did you know I insert action that person couldn't have known I did unless they are guilty" reveal. Eg, "Who would have thought that a young girl would get stabbed to death in a town like this?" "I never said she was stabbed". </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-07-03 11:54:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Hahahahhhahahahahahahhahhaha </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-06-26 11:50:33 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> CBF finding a good lookalike photo but he looks a tonne like Gerry from Parks and Rec.
+
+http://imgur.com/8iRTgrv,qOanlhM#0 </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-06-25 15:53:13 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Sure but I was referring to surveillance states admitting publicly of surveillance not whether or not people knew or it if it is technically feasible. The real argument against what I said is in the logic: if you are a surveillance state, you will say your are not. If you're not a surveillance state, you'll also say that you are not. Meaning there is no implication from saying you are a surveillance state to actually being one. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-06-25 15:34:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'd appreciate the honesty. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-06-24 22:01:26 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> In the history of all surveillance states, I wonder if this has ever not been said at some point . </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-06-23 12:36:09 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> A think pad with arch is the fixie and beard of the web dev world.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-06-23 12:35:06 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> That must have been some incredibly CSS (link?). I've run other peoples code with some fairly epic CSS animations and didn't notice anything slow on a low specked MacBook Air. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-06-23 12:33:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> It's true. I'm a backend dev and don't spend all that much time in Photoshop or apps to that effect and can imagine a "decent rig" being required if you did. I installed an SSD before they were standard and was pretty blown away by how quickly my computer booted. So there's that. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-06-23 08:33:56 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Sweet, I'm really jealous, my text editor is so slow! You must make websites so fast. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-06-18 12:20:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Did he not watch any science fiction before travelling back in time! This is exactly why people shouldn't do it. He'd probably be in the top 5 single people that influenced today's society and now he's dead and his whole line of descendants never existed, despite what Dan Brown will tell you. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-06-17 04:01:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> How do you ration electricity? Are they storing it in battery's or only allowing some venues to have electricity when the game is on?
+
+Edit: article finally loaded on phone, they're getting it from a neighbouring country and shutting down a factory. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-06-10 22:19:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Gangsta Squad. I can't work out where to begin describing the worst part of this movie. I guess it was mainly the dialogue followed by the story then the costumes and everything else.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-06-08 18:30:09 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> He is a particularly extreme example of his own point. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-06-08 18:28:27 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This naming convention derived from Pokemon potions? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-05-07 03:07:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Only 24GB memory? dude, how do you even open a text editor. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-05-06 18:23:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I had no idea the devs in r/web_design were so old. Client side JavaScript frameworks are the future (and the present for that matter). Hell, backend JavaScript frameworks are probably the future too! HTML was never designed for dynamic views but guess what? People wanted them so people built tools to do it. All of which (that I know of) are JavaScript or something that compiles to JS.
+
+So in answer to your question, I wouldn't call it "common practice" and would go as far as to say that you should only do it if it's a requirement of the project you are working on (or if you genuinely don't need it, CSS3 has some fancy stuff that does a lot of what people used to use JS for).
+
+Edit: in response to all the Anti-Angular SEO stuff in other comments [link](https://developers.google.com/webmasters/ajax-crawling/)
+
+Edit 2: arguably the three biggest names in web Google, Facebook and Twitter have all built and promoted their own client side JS frameworks: angular, react and flight respectively. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-05-06 16:16:25 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I disagree with this as a blanket rule. I use the bootstrap hidden classes fairly regularly. All the _important_ content should be available on mobile (obviously), but sometimes a carousel or slider just looks stupid on a mobile display. I also often hide the sidebar or at lease some of it if it's not crucial. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-05-06 03:49:26 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> That's about what Apple made in profit (not revenue) every 6.5 minutes for 2014 Q2. 
+
+[source](http://www.apple.com/pr/library/2014/04/23Apple-Reports-Second-Quarter-Results.html) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-04-26 15:22:15 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'd use wordpress for this although, as mentioned, a bunch of different CMSs could support the functionality you want without breaking a sweat.
+
+User management will be performed by the CMS and unless you are an absolute pro, never try to roll your own user management/authentication system. I did a quick search and wordpress has existing, free plugins that support the ability for users to vote on articles.
+
+Ads can be done through Google. Basically you sign up for Adsense and they give you a snippet of code that you copy and paste into your page. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-04-26 09:34:53 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> What is the site for and what sort of functionality do you need? For simple sites (or even moderately complex sites) I'd recommend using a web host and not self hosting. You won't need to worry (as much) about security and don't need to be on call if the server goes down for some reason. If you are sure you want to admin your own box then there is a fair bit for you to learn in the way of security, hosting and operating a computer from the command line. But a good place to start is with a web server like Nginx or apache. Node.js is a JavaScript runtime and can be used as a webserver but I'd recommend the other two unless you have a specific reason for it.
+
+HTML and CSS is probably where you want to focus your learning. JavaScript is great but for simple sites you may be surprised how little you need (however you may want to use some common libraries jquery is often your friend but can also be unnecessary).
+
+I'd also look at some CMSs. Wordpress is pretty good (although seemingly unfashionable at the moment) and you may be surprised how many large companies have built their sites on this 'blogging platform'.
+
+Regarding a domain name. You'll want to buy that from a domain registrar and then look for someone to host the domain (most registrars offer hosting too and I highly recommend not self hosting). Then once you've worked out how you are going to host you need to 'point' your domain at the server hosting your site.
+
+Anyway, hope this helps. I'm writing from a phone and can't read your comment while I write but basically building and hosting websites isn't easy. I'd start with simple sites that don't use JavaScript heavily first and use an external web host. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-04-10 08:11:47 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Similarly if you turn off notifications in the system settings it prompts you to turn them on every time you open the app. Jokes on you Facebook, I just deleted that shit and used WhatsApp. Wait. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-04-09 23:31:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> My security profile involves a firmware password (so the drive can't be wiped it's also an MBA so the drive is soldered in), a password-less 'visitor' account with a lot of parental controls to encourage the thief to login and connect to some form of internet and an application called Prey which is free and awesome and allows you to remotely mark a device as stolen/missing which starts a process of the laptop (if online) sending back details, screenshots and iSight photos from the machine. I'm pretty happy with this but if it got stolen, if sill doubt I get it back.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-18 16:51:42 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I don't know why you've gone on for five paragraphs about lane filtering. Of course there is shit a cyclist shouldn't do: run red lights, turn left on red lights and ride on the wrong side of the road to name a few. It's why we have laws specifically against this. The video doesn't depict the cyclist lane filtering nor was it a part of what I said. She is riding straight down a bike lane past stationary traffic. The taxi stops for the red light ahead behind several other cars and the passengers decide to get out without checking. The cyclist was not at fault. The people opening the door, while in traffic, without the driver pulling over are at fault. Don't waste your time responding with a bunch of legal references and sentences like "This is a necessary imperative for our modern Australian society to function" unless they are relevant. Reddit isn't your first year legal theory class, you don't get points for long words. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-18 10:38:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I apologize, it appears you can't read. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-18 10:32:49 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah I should've said it upfront, don't post their details here. Get in touch with the woman (or whoever posted the video) or the police. But I think it's regressive to ignore reddit's utility in helping with these sorts of things (not just from you, this sentiment shows up all over the place). People just need to be way more careful about how they share the information. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-18 10:21:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> So by 'the ending' you either mean her getting car doored, in which case we've learnt you know how to read the title of youtube videos or you mean 'three guys where unapologetic assholes that never gave her their details' in which case I don't know why you bothered to fucking write this. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-18 10:16:44 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I have trouble replying to your view as a whole but I think there are several parts therein with varying degrees of correctness:
+
+the Democrat Party consciously and deliberately uses race as a tool to win elections
+
+I agree if by 'use race as a tool' you mean 'target racial demographics'. They also target younger folks, environmentalists and women. I don't see the problem with identifying issues that a certain group respond to and **campaigning** on it. Unfortunately I think it would take some very deep analysis to actual look at track records of achievements because of the complexity, hostility and divisiveness of the houses when actually passing laws. 
+
+while simultaneously perpetuating racial stereotypes, 
+
+Can you give an example of this with a specific race, stereotype and example where the party (not a single democrat, as a corollary to your statement: One shit democrat isn't enough) has perpetuated the stereotype.
+
+ keeping their constituents dependent on government aid, 
+
+I think that this opinion it's often very short sighted. Many long term policies require generous aid for an entire generation of people for almost all their lifetimes so that their children and descendants will not be dependent on government aid. If done well, it doesn't take long for the next generation to payback all that aid. Moreover, I think trying to ensure everyone has equal opportunity is worth spending a lot of government money on even if it mean keeping a lot of people dependent on government aid - so maybe I do actually agree with you on this but think it's secondary.
+
+ and perpetuating the idea that all rich/middle class/republican people are white and at an advantage because of the color of their skin.
+
+Yeah I don't disagree with this nor do I think it is a good thing for them to do. But it is politics and the Republicans similarly paint all Democrats with one very negative brush.
+
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-18 09:37:43 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  when I have consciously engaged in a dangerous activity where I know, or at least ought to reasonably know, that a normal and everyday event may cause my severe injury or death, then I do not cast liability upon someone else to take care of my safety.
+
+Yes you do. Anytime you get in a car you are putting your life in the hands of every other car driver you pass on the road. If that other driver is drunk, distracted or just careless and kills or injures someone in your family, there's no way you aren't "casting liability". Nor would anyone else be unable to which is why we have laws to deter people from being drunk, distracted or careless when driving.
+
+This is exactly the same: Cyclists have a right to be on the road, they are susceptible to the carelessness of other road users so we make laws to protect them. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-18 07:34:08 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah, [they do](http://ajph.aphapublications.org/doi/abs/10.2105/AJPH.2012.300762?journalCode=ajph ).
+
+[Non-scientific version](http://www.theatlanticcities.com/commute/2012/10/dedicated-bike-lanes-can-cut-cycling-injuries-half/3654/) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-18 07:25:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The taxi driver was not turning left (he was stopped quite a way back from the next intersection which he went straight though) and he didn't have his indicator on as a warning. So I'm not sure how relevant that law is. I also disagree that you can't do a shoulder check from the backseat passenger side. I regularly sit in the backseat and, as a cyclist, am acutely aware of checking before I open my door and have never found this to be difficult. Sure this might be car specific. For interest, vicroads recommends opening the car door with your inside hand in order to turn your body around and remember to look. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-18 07:07:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Of course 99% of the time you aren't going to hit a cyclist when you open your car door, it's in that 1% that [people die](http://www.smh.com.au/national/reflecting-on-a-tragedy-20111125-1nzd7.html). This also isn't a question of how 'easy' it is to check for a cyclist (which it is, you just turn your head slightly and ) it's that people don't remember to check at all and this habit is [seriously injuring and killing](http://www.vicroads.vic.gov.au/Home/SafetyAndRules/SaferRiders/BikeRiders/BikeRiderSafety.htm) a heap of people each year.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-18 06:31:45 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Because it's the law that you check before opening car doors.
+
+Rule 269(3) of the Victorian Road Safety Road Rules 2009 states it is an offence to cause a hazard to a person or a vehicle by opening a car door, leaving a door of a vehicle open, or getting off, or out of, a vehicle. 
+Please note that this offence covers a range of situations when people are getting in or out of vehicles - for example opening a car door into the path of a bike rider
+
+Source: [the law](http://www.vicroads.vic.gov.au/Home/SafetyAndRules/SaferRiders/BikeRiders/Cardoorsbikeriders.htm) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Car dooring in Melbourne, can anyone on here identify the guys in this video? </TITLE>
+<DATE> 2014-03-18 06:10:17 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-09 07:19:49 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Quite different to what you're talking about but also similar: [Pirate Bay eyes P2P web hosting with browser app designed to foil takedowns](http://www.zdnet.com/pirate-bay-eyes-p2p-web-hosting-with-browser-app-designed-to-foil-takedowns-7000024878/) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-05 17:51:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm not sure I agree that it's the greatest accomplishment of humanity but it certainly is incredible when you think about it. Also crazy is that for most people (those not using satellite connections or cellular) the Internet is physically connecting everyone on it. The copper wire coming into my house connects to more copper wire which connects to machines which are connected by more wire all the way to some guy's house on the other side of the world. We use the word cloud and imagine stuff being beamed into it but its a lot more physical that that. And yeah cause someone will bring it up, I'm ignoring wifi which is the last tiny fraction of a percent of the distance covered by Internet. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-05 14:07:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I really liked the message of the speech, namely, "every time the prime minister opens his mouth people that would never ordinarily vote greens decide to do so". But, if we are going to offer some constructive criticism, please work on your oratory skills. It was pretty clear you were reading word for word off your papers. I can't think of a single good speaker I've seen in parliament since the election. Anyway, keep fighting the good fight. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-04 20:40:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I tried to use Netflix from Australia via a VPN but couldn't sign up without an American address on my credit card or an American PayPal account. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-02-20 00:12:13 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Also worth mentioning that it wasn't a tax break or cash handout. From what I could understand, some business men did what business men do and made it that News Corp lost $2 billion and some other companies owned by Rupert that were conveniently in  tax havens made $2 billion. Then, because of the loss, News Corp was owed some money by the ATO  (roughly $600 million) which the ATO fought paying them and lost. The fighting meant that with interest News Corp was owed $880 million. This really isn't the Abbott government's fault. The problem is that The Australian (News Corp) blamed the budget blowout on reckless spending by Labor when the single largest cause of the blowout was this payment to News Corp! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> In honor of Rupert Murdoch's $880m tax break, I wanted to remind people that this exists. </TITLE>
+<DATE> 2014-02-18 17:10:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-02-18 14:50:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Not if the web server user (as in www-data or whichever user the http server runs as) has full permissions or owns the Wordpress directory. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-02-18 11:40:54 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Time. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-02-18 11:38:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I do some WP themeing on my laptop and to save battery by not having the chunky MySQL server process running in the background I use [this plugin](http://wordpress.org/plugins/sqlite-integration/) which integrates WP with sqllite (a serverless, flat file database). Warning though, it's slower than MySQL so only use it on low/medium traffic sites. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-02-18 11:31:37 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Plugins can (and usually are) installed via the admin web interface. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Something cool I haven't seen before, can anyone explain how it's done? </TITLE>
+<DATE> 2014-01-28 02:17:20 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I was recently reading [this](http://www.thedailybeast.com/articles/2014/01/27/the-woody-allen-allegations-not-so-fast.html) article and started scrolling, eventually got to the next article and noticed the url changed without a page refresh/submit. I haven't seen this before and can't work out how it could be done. Insight appreciated. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-01-21 03:41:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Is the device name something like 'Firstname Lastname's iPhone' because that would actually be helpful. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-01-20 07:58:02 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Julia? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-01-20 07:48:49 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> If I wasn't quite so lazy I'd post a link to the article where Daniel Craig talks about writing some of the dialogue in QoS because of the strike. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-01-18 19:59:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I was thinking there was a chance the phone number or perhaps an apple ID got saved. I left it at lost property at the station. Out of curiosity, can you direct me to where the device info is stored? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> For travellers with iPhones/iPads, an article I wish I had read a month ago. </TITLE>
+<DATE> 2014-01-06 09:51:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-01-06 09:47:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> That's crazy, this started showing up for me yesterday and I had no idea why. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-01-05 20:32:47 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The fuck are you talking about?! I said 'let' and is it too difficult to stop [it from happening]. I'm travelling through Africa where lots of countries unofficially use USD and I know it's the same in many parts of South-East Asia.
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> ELI5: Why does the US let other countries use its currency? </TITLE>
+<DATE> 2014-01-05 20:24:14 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Is it beneficial to the US in some way or just too difficult to stop/police? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-01-05 12:20:48 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Safari for browsing because, as many other has said, chrome drills the battery. But i still use chrome for web development. The inspector in safari is fuck-off slow and buggy and the chrome one is very smoothe.
+
+Edit: I also fucking hate how in safari, cursor focus is given to the page when it loads even if I've already started writing a query into the address/search bar. With google as my homepage I've searched for the second half of what I wanted to search countless times. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-12-31 09:08:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Source? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-12-30 07:35:59 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This surely won't be a popular opinion but I feel that the improvements you see when you upgraded are a bit manufactured. That's to say, I recently upgraded an iPhone 4 from iOS 6 to 7 and couldn't believe how laggy everything became. Opening apps (particularly messages) would take a few seconds, the camera would freeze for several seconds after a photo and the list could go on. I wish you could easily downgrade the OS . Speed is much more important to me than features. And no I'm not saying Apple are a part of a obsolescence conspiracy it's a natural part of the hardware-software upgrade cycle but just frustrating.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-12-28 11:09:42 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Not really an answer but still relevant: I recently listened to an audiobook by Christopher Hitchens and am now reading another of his books. The voice in my head while I'm reading at the moment is his which is quite pleasant. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-12-28 10:52:53 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This is perfect, thanks. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-12-27 19:56:28 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thanks, I still find this a little counter intuitive but it makes sense. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> ELI5:Why can't some structures be scaled up in size? </TITLE>
+<DATE> 2013-12-27 17:17:45 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I've read that ants, for example, can't be much larger than they are because their bodies couldn't support their own weight (or something like this). Similarly there are insects that can jump 1000's of times their own height/length but supposedly if you scaled the insect up to the size of a human it could no longer achieve such feats. Physics doesn't change at these scales, what does? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-12-23 21:44:10 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Careful with open DNS in some countries. It can fuck with some CDN's. I did this a while a go and suddenly app updates on iOS (which used to be very fast) started lagging and often not finishing at all. Changed my DNS settings back and that fixed it. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-12-19 18:20:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah there is no way you have any idea how many are sold to households. I know several people that have pre-ordered them for home use (arguably a waste of money for them). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-12-09 16:27:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I think they (let's face it 'he') might be saying 'some people still pay'  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-27 12:55:14 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> without sudo I am getting some permission denied issues. Example:
+
+    $ composer install --profile
+    [10.1MB/0.13s] Loading composer repositories with package information
+    [25.4MB/20.98s] file_put_contents(/home/x/.composer/cache/repo/https---packagist.org/p-provider-latest.json): failed to open stream: Permission denied
+    [25.4MB/20.98s] http://packagist.org could not be fully loaded, package information was loaded from the local cache and may be out of date
+    [26.4MB/21.11s] Installing dependencies (including require-dev)
+    Killed
+
+Latest version of composer:
+
+    $ composer self-update
+    You are using the latest composer version.
+
+PHP version is fine.
+
+    $ php -v
+    PHP 5.3.10-1ubuntu3.8 with Suhosin-Patch (cli) (built: Sep  4 2013 20:00:51) 
+    Copyright (c) 1997-2012 The PHP Group
+    Zend Engine v2.3.0, Copyright (c) 1998-2012 Zend Technologies
+
+Same errors with verbose:
+
+    $ sudo composer install --verbose
+    Loading composer repositories with package information
+    Installing dependencies (including require-dev)
+    $ [back at prompt]
+
+edit: thanks for the suggestions. Will try installing something else with composer (haven't done this before) now. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Been struggling with this install all day! </TITLE>
+<DATE> 2013-11-27 12:25:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> **UPDATE:** So I worked out what was wrong and was able to fix it: as mentioned below, the server I was running this on is very low resourced (512MB RAM, 5GB HD) which doesn't leave much when you have mysql server, php-fpm and nginx all running along in the background. First, as suggested by [u/Garbee] (http://www.reddit.com/user/Garbee) below, I tried running `composer install` as the web server user. This solved the permission issued but resulted in an unhelpful error message of `Killed` before the process died. I tracked down a similar issue [here](https://github.com/composer/composer/issues/1815) which said running out of memory was likely the problem. So I ran `top` saw that there were a bunch of processes eating all the memory, killed mysql, php-fpm, nginx, whoopsie and a couple of other non-root processes. I also added a swapfile using [these instructions](https://www.digitalocean.com/community/articles/how-to-add-swap-on-ubuntu-12-04) (this may not have been necessary but I did it anyway) and tried again. While running I watched the php process in top and it maxed out at about 800m of memory. The install finished and the welcome page is loading fine.
+
+**Original**:
+
+So firstly, I've deployed a number of sites built using laravel and would've successfully installed it locally dozens of times. So please no help along the lines of, 'visit http://laravel.com/docs/installation and follow the instructions'. When I run:
+
+    $ sudo composer create-project laravel/laravel projectName --prefer-dist
+
+    Installing laravel/laravel (v4.0.9)
+      - Installing laravel/laravel (v4.0.9)
+        Downloading: 100%
+
+    Created project in projectName
+    Loading composer repositories with package information
+    Installing dependencies (including require-dev)
+
+And that's all the output. I then get the shell again. Now I've run the same command on a different server and sure enough, all the dependencies (log, whoops etc etc) get installed. But on this particular server they are not. It seems like the  composer process just dies without completing. The particular server I am running this on is pretty low resourced but should be good enough for this installation. Has anyone ever experienced this and if so, did you find a way around it?
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> What do you get away with doing to bad customers/clients at work? </TITLE>
+<DATE> 2013-11-26 09:04:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I used to work at a cinema candy bar and would give rude customers heaps of ice in their drinks and not fill their popcorn all the way to the top. I also justified it to myself that they probably didn't need those extra few mouthfuls of sugar/salt. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-26 09:02:17 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I laughed remembering such a thing as the 'Outside' profile. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-26 08:56:49 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This is exactly what I wanted to know. Thanks, I really appreciate the response. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Question about the NBN. </TITLE>
+<DATE> 2013-11-26 06:50:29 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Just got the NBN connected. 95 Mbps downspeed, love it, thanks labor. My question is whether there is any difference between the internet service (as opposed to customer service) provided by the different ISPs. I understand that in the days of ADSL the different ISPs had varying degrees of quantity and quality hardware at exchanges etc and could provide more consistent internet speeds with varying traffic, for example. But with the NBN are they all just offering the same thing? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-25 03:18:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah I now have mixed feelings about whether I want a double dissolution. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Honeymoon's over. Labor lead Coalition in Fairfax-Nielsen poll. </TITLE>
+<DATE> 2013-11-24 21:58:14 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> My GF said my brother was attractive so I said her sister had a great rack. </TITLE>
+<DATE> 2013-11-24 04:50:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-18 15:23:41 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'd say math is only discovered. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> First date, you (guy) finishes his meal, girl doesn't finish hers. Can guy ask to finish off girls food and still have a shot at second date? If not, how about if she offers? </TITLE>
+<DATE> 2013-11-18 10:57:51 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-18 05:15:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah so I couldn't be bothered going into it but the landlord wanted them (the boxes) in the garage instead of the hallway which would involve getting a drawstring put in from the telstra contact point through to the garage powerpoint. Apparently drawstrings aren't something NBN guys do so the landlord is paying an electrician to do it then having the NBN guy come back. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-18 03:28:43 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah but month to month? I had 8 people do mavericks updates on their macs which put a dent in our downloads but that happens once a year. I also understand there are people that will do this legally but I think a majority wouldn't be so. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-18 03:18:28 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Conroy was a flog. Minchin (arguably more of a flog) gave him a hard time about commenting on matters while the court was sitting. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-18 01:38:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I think this is the first time I've seen it written 'world war two' and not WW2 or WWII. That's all. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-18 01:25:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> If the petrol station had reasonable evidence to suggest someone was going to misuse petrol then sure, I'd lay some of the blame there. But as it stands I'm guessing almost 100% of people use petrol for what it is intended and it would be unfeasible for petrol stations to determine if someone was going to misuse it.
+
+If you think ISPs are oblivious to that fact people are pirating content then you're ignorant. With 0 evidence at all, I'd say any non-business consistently downloading 100GB in a month is likely pirating content. Especially in Australia where we don't have Netflix or some equivalent and I'm very happy for people to tell me I'm wrong here and then say where their 100GB went in multiple consecutive months.
+
+To one of your other dot points, I think if there were a fair few bombs getting distributed by AusPost and AusPost refused to do anything about it, people would be pretty supportive of the government stepping in and forcing them too.
+
+The Telstra example is different because of how intrusive surveillance measures would need to be in order to actually police. ISPs would not need to inspect packets, it could be done by flagging high usage accounts and then checking IPs against lists maintained by rights holders like the MPAA (who I hate) that build lists using torrent programs that scrape sharing IPs. No privacy infringement required.
+
+EDIT: just realised you wrote hit and run not stealing petrol. Apologies, don't know where I got the stealing thing from. Changed first paragraph. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-18 00:48:38 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> You're right, Conroy definitely appeared to take sides although his actions didn't go beyond saying that he may introduce legislation to enforce the decision of the court although apparently Rudd was opposed to it or at least 'non-commital'. 
+
+To your second point, I don't agree with the analogy. Petrol stations, I imagine, would be really against people stealing their petrol, ISPs on the other hand have been the party profiting on the explosion of piracy. Seriously, who needs more than a 15 GB if you aren't downloading a tonne of multimedia and yeah I'm including people doing it legally but most don't. ISPs are also the only player that actually has the ability to stop piracy but see the last point for why there is a massive disincentive for them to do so. Basically I'm against piracy, I'd much rather pay for my content but until it's at a price I'm willing to pay, I'm going to do something else. To that point, a-friend-that-isnt-me used to pirate a tonne of music, then spotify showed up, now he doesn't. I realise this is not at all what we were originally talking about but what is reddit for if not tangential comments. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-17 23:55:48 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This is the first time I've seen that comparison made. The iiNet case (that I know of, there may have been another) was between them and Roadshow Films and AFACT which was an offshoot of the MPAA. I can't remember if the government took a side on this.
+
+Relevant: http://en.wikipedia.org/wiki/Roadshow_Films_v_iiNet </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-17 23:25:04 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> What are we even doing here? I don't want to be embarrassed that I'm from Australia when abroad.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-17 23:16:37 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Credit where credit is due and debit where debit is due. Highjacking the top comment to remind people that the draft we saw the other day was written under Labor. I'm a dead in the water lefty-greeny-labor supporter but would be a fucking hypocrite if I didn't acknowledge they did some shit things too including this. Here's hoping the OPs article isn't just lip service. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-17 12:03:57 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Can only speak on behalf of Australia, but we have a national GST which is fixed at 10% on all goods and services. Prices are almost always advertised inc. GST and very occasionally aren't but if not will say exc. GST.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-17 02:54:42 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [From a while back.](http://www.reddit.com/r/apple/comments/1mv6m3/the_most_significant_ios_feature_you_havent_heard/) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-14 09:19:43 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Your phrasing makes me think you are an old wise man telling the secrets of his trade to his young apprentice. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-13 02:19:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> So you're saying you think it's precautionary and not to do with increasing out ability to discern the smell? I think you're right that we definitely do it when we are being precautionary but we do it also when we're not (smelling a flower, for example) and I genuinely think it makes it easier to smell when we do it. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-13 01:51:28 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Really? It seems pretty natural and dogs definitely do it. Maybe I described it poorly but I mean we break up the single nasal inhale with a few (normally 4 for myself) short breaks. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-13 01:49:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Screenhero](http://screenhero.com/) is pretty awesome (and free at the moment). It's a small application centred around screen sharing. As the unofficial IT guy of my family it comes in handy. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> ELI5: Why when we want to smell something do we take multiple short sniffs instead of one giant one? Dogs seem to do it too. </TITLE>
+<DATE> 2013-11-13 01:47:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I figure it's something to do with maximising the ratio of 'smelly stuff' to air we inhale when sniffing but I'm thinking there might be something to do with how our 'smell receptors' work. 
+
+Edit: downvote the shit out of me but since when is ELI5 and invitation for every man and his dog to throw out their idea? I thought this place was for people that know answers and can explain them to an uninformed asker. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-12 07:36:25 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I've got no idea when the 24 hours resets, Pacific Time I'd assume? So an hour and a half to go? (currently at 81%) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-11 01:20:44 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Damn it, this was the strongest evidence I had that I might be living in a Truman Show world. Although I have been to Fiji... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-11 01:15:53 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm not convinced this isn't [Jonathan Pryce](http://www.fanphobia.net/uploads/actors/2838/Jonathan-Pryce-in-Leatherheads.jpg) in disguise. Which would be epic because then we could be living in the the plot of [GI Joe: Retaliation](http://en.wikipedia.org/wiki/G.I._Joe:_Retaliation) except with the Pope instead of the US President. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-09 07:54:48 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> (1) web development languages and frameworks come in and out of fashion (out more than in). Without any specific evidence, I read a fair amount of development blogs and feel like even Ruby is declining in popularity in comparison to Angular, Backbone, React, Dart and other JavaScript based frameworks. (2) perhaps try looking for a PHP framework to learn rather than the language. It's a more valuable skill set to have and you learn more about the language at the same time. My personal preference is Laravel. There's a book called code bright which is a good starting point and then and advanced book written by the maker of the framework. 
+
+Edit: clarified a point about JavaScript frameworks. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-09 06:14:14 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> So win win?
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-08 11:55:17 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> To say nothing of a lesson in typography. Four font faces, one of which is hardly legible. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-08 10:17:03 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> They're appealing to the last generation that find them relevant who probably don't know about cookies. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-08 09:20:35 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I don't know why you're getting downvoted. You are right and the OP has corrected the heading.
+
+Edit: definite article. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-08 09:18:43 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm not a 100% sure but I think incognito/private browsing mode might get around theage's restriction. Just tested it quickly then and got to 15 articles without it saying I had to pay. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-08 09:12:40 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Cool your jets. shnx_ isn't arguing against a point no one made. You made the point that the CSIRO (who I am a big fan of and hope to work for one day) 'gave the world WIFI' which is not true given how most people will interpret that statement. If you read the article you'd see that even members of the team at CSIRO that worked on the project acknowledged that they didn't invent any of the core elements of the wireless strategy. Moreover, that the actual standard adopted by IEEE came from Lucent and NTT, who testified that they had never heard of the CSIRO, never mind stolen their technology.
+
+TL;DR a heap of people were working on the problem of wireless networking at the same time and the CSIRO happened to patent an aspect of it which others were already doing but hadn't bothered to patent. So without ever creating a device that performed wireless networking, somehow the CSIRO have the balls to claim they invented WIFI. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-07 06:45:35 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah or some guy just mislabelled their arse and mouth. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-07 06:42:24 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> thereby cementing his reputation as the soup nazi. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-07 06:33:38 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> TIL there is a wikipedia page for lion_versus_tiger </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-05 11:17:28 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> why stop at the bullet? give the jockey the equivalent injury - let him writhe around in pain for 20 minutes _then_ bring out the green screens. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-05 10:49:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Couldn't agree more. I fell into computer science, taught myself web development which evolved into web application development out of curiosity which I did as quite highly paying casual employment while studying. Dozens of tech companies (some local but many massive multinationals) would come to Career fairs at uni. I was lucky enough to get an internship (I say lucky enough because my grades are slightly above average) with one which turned into a job post study. This is not an uncommon situation for the people in my cohort. There does seem to be a bit of a protectionist mentality in much of the older tech people I've encountered that don't want people to flood the market for obvious reasons. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-03 01:03:29 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> High waisted jeans. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-03 00:08:43 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Are the circumferences infinite? I understand that the areas converge but the circumferences don't? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-11-01 02:35:29 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I feel for overweight people that Kyle Sandilands inadvertently ridiculed by going from being 'that fuck face' to 'that fat fuck face'. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-29 23:43:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> People always go on about only having to shut down notebooks every week or two or sometimes as long as months but I like to shut mine down most nights as a psychological - that's enough time on the computer today - response as well as that I tend to feel (no substantial evidence) that things run more smoothly when I do: less beach ball, less app crashes, faster opening times for apps. This may just be that shutting down closes everything meaning that each session doesn't have a tonne of open but unused browsing tabs and apps eating up memory but it works well for me. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> What are some perfectly normal things that come across as really weird? </TITLE>
+<DATE> 2013-10-28 04:23:34 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I've always thought people smelling their hands is really weird in almost any context but there isn't really a reason why it should. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-23 00:29:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah this is something that should come up when people whine that Macs are overpriced for their hardware. I went to the Windows store online to see how much Windows 8 costs ([here](http://windows.microsoft.com/en-au/windows/buy)) and I honestly couldn't work out where to buy it or even see the price. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-21 13:17:38 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> True, after so long with Adblock I'd almost forgotten google search result ads. I thought you might've been referring to the bandwidth. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-21 11:51:04 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I think it was useful when Internet was slow and the meta description given in the results was poor. Nowadays I generally find the information I want before I've finished typing with the combination of instant and the contextual page descriptions. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-21 11:49:19 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Did I miss some sarcasm there? How is it costing them millions?  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Why does Google still show "I'm feeling lucky"? </TITLE>
+<DATE> 2013-10-21 09:21:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> With Google Instant, the "I'm feeling Lucky" button is a little redundant as it disappears as soon as you start typing and clicking the button prior to typing anything just takes you to the Google Doodles page. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-20 13:24:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I actually found out about this law watching him, he says they can't show it exactly as it happens so he narrates over the footage and I think they cut out a bit.
+
+edit: just to clarify, I don't know if I was watching the exact thing you did but I was watching him. Pretty incredible it is real. I don't know if I'll completely believe it until it's done to me though. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> TIL The British Hypnotism Act (1952) prevents the broadcasting of hypnosis procedures due to the risk that people watching the broadcast are hypnotised and cannot be brought back. </TITLE>
+<DATE> 2013-10-20 12:48:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-19 12:27:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The word "manifest" makes what I am sure is a pretty boring document seem interesting. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-18 01:58:53 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I agree with your first point. Apple have said iPhoto can handle up to 250,000+ pictures although it doesn't say how well it can or that depending on how big those pictures are you'll probably need an external drive.
+
+To your second point I disagree. I have occasionally run some fairly large text classification programs on my MacBook and if I give it too much input it often tells me there is less than 10GB, 5GB, 1GB left of disk space and the shit's going to get pretty real if I don't do something about it. Then I kill the process and everything's fine.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-17 14:33:11 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Ok so I didn't write the whole story for the sake of brevity. I tried starting a new library and everything worked fine. Then I ran first aid on the old library. Even after the rebuild it beach balled indefinitely. Then I extracted the photos from the library, made her cull the duplicates and multiple-shots-of-the-same-damn-thing and got the library down to 14,000. Reimported and everything  worked fine albeit slowly. For unrelated reasons I installed a 750GB HD in it months later and haven't had any problems since. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-17 08:40:53 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> 
+Thus, legislatures create enhanced sentences. Policemen are not worth more as human beings, but they statistically find themselves in more life-threatening situations and we don't want to force them into scenarios where criminals have something to gain yet little or nothing to lose by the addition of killing them.
+
+I've got no idea if that is what the policy makers had in mind but I'm convinced. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-17 08:38:20 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Didn't check but I think you might be right. It was an old 2007-8 MacBook so I'm thinking =120GB and I know she listens to podcasts and would be surprised if she had ever deleted any. Anyway, I think the disk got filled by the swap space when iPhoto tried to bring a tonne of images into memory. I still think it should be able to handle this gracefully. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-17 05:43:41 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm the IT guy for my extended family and my Aunt asked if I could come and help her with 'some problems' she was having with her photos. She said she normally uses iPhoto so I tried opening it up and it kept crashing and occasionally taking the computer with it.  After several restarts I checked out the iPhoto library file and saw that it was ~90GB. Checking the contents I found 20,000 original photos and there was other stuff that had been modified too. Anyway, I had to move them all out of the iPhoto library file into separate folders so she could see them.
+
+TL;DR iPhoto will let you import more photos than it can handle. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-15 04:20:40 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I agree, I was thinking how cool it would be to get such a clear picture of the curvature of the earth and then I realised he was at 36,000 feet which I've been at (in a plane) and definitely didn't see a horizon with that shape. [Moment in question](http://imgur.com/PVheDxu).
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-13 06:03:42 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Every single person in that video is cooler than any white person has ever been. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-13 05:54:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This is how my coworker pronounced it. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-13 05:33:24 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> TIL 7 years as a web developer and I never knew this. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> How to pronounce "href"? </TITLE>
+<DATE> 2013-10-13 04:44:51 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Just wondering how people pronounce this on the odd occasion it needs to be said. I normally pronounce it: 'hay-ch-ref' but a co-worker recently said it aloud as 'h-ref' with the 'h' sounding like a small exhale 'ha'. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Optimisation question. </TITLE>
+<DATE> 2013-10-09 05:13:03 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> EDIT: how do you get code to show up properly? I tried indenting with 4 spaces at the beggining of every line.
+
+So I've got a fucntion:
+
+   int get_index(char c){...}
+
+This function needs to return 0 if c = a, 1 if c = b,..., 25 if c = z and 26 if c = ' 'space. I've come up with 3 different ways and I'd like to know which is faster. Note that I do note need to validate the input which will be one of a-z or ' '.
+
+1. This is the basic way I thought of doing it:
+
+    int get_index(char c){
+        if (c == ' '){
+            return 26;
+        } else {
+            return 
+        }
+    }
+
+2. This way I thought would be faster as I figured the equality check would be slower than a less than check as the computer (i think) checks ordinality bitwise from the Most Significant Bit.
+
+    int get_index(char c){
+        if ((int)c  64)
+        {
+            return (int)c - 97;
+        } else {
+            return 26;
+        }
+    }
+
+3. I figured checking sign would be faster again so:
+
+    int get_index(char c){
+        if ((int)c - 33  0){
+            return 26;
+        } else {
+            return (int)c - 97;
+        }
+    }
+
+4. Lastly, I thought there could be a way to do this with bit shifting but note that I haven't tested this one so the notation could be wrong.
+
+    int get_index(char c){
+        if ( (c  26)31  0){
+            return 26;
+        } else {
+            return c - 97;
+        }
+    } </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-08 00:35:03 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> So just to clarify, did he disconnect from that parachute and use a backup? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-08 00:29:06 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'd be more convinced if this research was conducted by a reputable institution. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-08 00:27:14 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I guess we know how Godzilla starts... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-07 06:26:19 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Just wanted to say thanks, this is exactly why I come to reddit. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-05 17:56:28 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This is a good answer. Forums are hard especially if you are needing to integrate them with authentication (which I assume you are given the points system). You also probably want them to be indexed and searchable, another task that can be more difficult than you expect. Then there is moderation and management functionality which you might need to build a front end for if the manager isn't technical. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-05 17:50:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah I'm in the same boat, I was offered equity in the business which was looking for funding but declined. Instead we negotiated a lower wage than I would usually charge with a bonus if certain thresholds of funding were achieved. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-05 17:30:59 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Perhaps because they didn't mention a framework they were using and definitely didn't give the impression they were developing with Python. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-03 07:38:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Don't know why you're getting downvoted when all the comments are positive. I'm relatively new here but it seems on smaller subreddits (probably on all but it's more noticeable when small) people like downvoting but not saying why which I think is shit. Anyway, I think your design is cool, it may be worth describing your creative process because, judging by many of the posts here, there are a lot of people that know very little about typography and don't realise it's as much an art as any graphic design medium. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-03 04:49:00 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Typical, blame Microsoft. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-02 08:06:38 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Fuck it, just use papyrus and while you're there just make your whole wedding Avatar themed. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-10-01 10:04:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Can you elaborate on the 'due to my own stupidity' part of your story? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-09-23 01:54:10 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Regarding WhatsApp I was meaning to imply that it was not available on iPads or Macs but completely get how it could be interpreted that way. And you're right, the number of ecosystems WhatsApp exists dilutes the argument comparing messaging rates.
+
+Regarding your second point about adoption, you answered it yourself in that apple could allow people to seamlessly use iPads, iPod touches and macs as there phone devices. The other day I was on viber and could transfer the call from my phone to my computer which I thought was pretty cool albeit a bit gimmicky.
+
+Lastly, I disagree that people would only use it if they had shitty minutes because I can imagine buying a lesser phone plan in order to accommodate for increased calls over FaceTime.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-09-22 10:44:59 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Took me a while to see it but with the parenthesis I can see what you mean. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> What are you the last generation of? </TITLE>
+<DATE> 2013-09-22 10:38:03 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm 22 and I realised that I was probably a part of the last generation that won't have a tonne of videos of their childhood. I also remember reading about how people born in the last 10 years probably won't know what the phone symbol () is from. I'm sure there are a bunch of things like this so reddit, what are you the last generation of? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-09-22 10:28:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Haha hadn't noticed, I think they've played this all very quietly and keeping it as 'FaceTime Audio' may have helped this stay below the radar. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-09-22 10:05:04 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> You're right, I was looking at an article from the end of last year. As an indicator of how quickly they've grown - WhatsApp was had sent 27 billion messages total in June of this year. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-09-22 05:54:11 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Completely agreed. Even if Apple staggered the introduction of this feature, first allowing you to toggle a setting 'Default to Facetime Audio on Wi-Fi'  which meant that if both users have this setting turned on and are on Wi-Fi it uses Facetime Audio and second just defaulting this setting to on. I think it would work. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-09-22 03:47:02 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I think 'current phone plans' may be a bit inaccurate. Here in Australia they most definitely are unless you are on an unlimited plan ($130/month on Australia's biggest telcom) and (at least 2 years ago when I was there) they were not free in the US where you even had to pay to receive messages and calls which was bizarre - although that may well have changed now. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-09-22 03:00:24 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> True, I didn't know this. Although that's how regular facetime started and, from memory, the next iOS update made it over cellular too. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-09-22 02:41:37 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I compared it to Skype and Viber when I discovered it and found it to be pretty superior to both although I'm willing to acknowledge that may 'testing' was pretty rudimentary: I got my brother the read aloud as the second hand changed on his computer and matched it with mine (times are both synced from time servers). Anyway, much less than a second delay, comparable to standard phone. Also very clear quality. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2013-09-22 02:19:28 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Sorry, writing from in iPhone where text generally looks pretty cluttered, will add. </TEXT>
+</WRITING>
+</INDIVIDUAL>

@@ -1,0 +1,3 @@
+pred_roberta: Accuracy = 0.9593, Precision = 0.5376, Recall = 0.9358, F1-Score = 0.6829
+pred_roberta_w_mamba: Accuracy = 0.9695, Precision = 0.6150, Recall = 0.9285, F1-Score = 0.7399
+pred_our: Accuracy = 0.9836, Precision = 0.7670, Recall = 0.9344, F1-Score = 0.8425

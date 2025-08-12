@@ -1,0 +1,2751 @@
+<INDIVIDUAL>
+<ID>subject4503</ID>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-05-03 08:37:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Here's the film](https://www.youtube.com/watch?v=eTo4BQXKGCY). Because I had nothing better to do, I found the scenes:
+
+* [Opening cases](https://youtu.be/eTo4BQXKGCY?t=7m)
+
+* [Counting something-or-other](https://www.youtube.com/watch?v=eTo4BQXKGCY feature=youtu.be t=15m4s)
+
+* [Fixing bayonets](https://youtu.be/eTo4BQXKGCY?t=27m)
+
+* [Carrying an injured soldier](https://youtu.be/eTo4BQXKGCY?t=35m15s)
+
+* [Lancashire man](https://www.youtube.com/watch?v=eTo4BQXKGCY feature=youtu.be t=32m26s) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-05-03 04:36:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Accurate. I'm hard of hearing myself, and use lip reading to fill in the gaps. Lip reading isn't exact, because many words can look identical - "vacuum" looks like "F you" - but one can make an educated guess. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Forensic lipreader watches silent footage of WWI soldiers, and reconstructs their conversations. </TITLE>
+<DATE> 2018-05-03 01:41:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-29 18:38:53 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm not certain about this, but try step functions. Have one function that initiates the connection outside of the handler - this will ensure it only executes in cold starts. Invoke the second Lambda inside the handler, and pass the database connection. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-20 04:50:43 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The people beating up Alfred - were they the robbers from the first episode? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-20 04:41:48 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Subtitles identified as a gospel melody - no clue which one. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-19 08:46:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> MongoDB is a document DB. DynamoDB is a key/value store.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-17 08:52:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I enrolled in the Dominion Driver course a couple years ago. One eight hour course on a Saturday. The material is dry, but the instructor was respectful, and made the class interactive to pass the time. You might have a hard time finding someone whos lenient on time - I seem to remember that she mentioned that DMV is strict about the scheduling. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-16 19:48:29 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Why do you want to? S3 is an object-level file store - not a block-level file store, like an ordinary disk drive. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-16 02:50:40 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> There does seem to be something funky. See below:
+
+     $vms = Get-AzureRmVMs
+
+     # This returns without an issue.
+     Write-Host $vms[0].VmSize
+
+     # This returns a blank value.
+     for ($vm in $vms) {
+          Write-Host $vm.VmSize
+     }
+
+When you're iterating through a for loop, you need to use `$vm.HardwareProfile.VmSize`:
+
+     for ($vm in $vms) {
+          Write-Host $vm.HardwareProfile.VmSize
+     } </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-11 19:34:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Here's something to get you started:
+
+    Login-AzureRmAccount
+    $subscriptions = Get-AzureRmSubscription
+
+    forEach($subscription in $subscriptions) {
+        Select-AzureRmSubscription -SubscriptionId $subscription.Id
+        $vms = Get-AzureRmVM
+        forEach ($vm in $vms) {
+            Write-Host $vm.Name
+
+            # Create a lookup table to equate VM size to compute specifications.
+            Write-Host $vm.VmSize
+        }
+    }
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-08 19:41:10 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Solved! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-08 18:59:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> We located this ring amongst my great-grandfather's things, but can't determine the significance of the insignia. One side is marked "32", whereas the other has a flag insignia.
+
+My immediate thought was a class ring ("32"  1932), but that timeline doesn't match for a graduation year. My great-grandfather belonged to a number of sportsman clubs, so perhaps it originated from there.
+
+The ring is 10 karat gold, and marked "PAL.TOP" inside the band. Chances are nobody knows where this is, but the ring was likely obtained in or near Schuylkill County, Pennsylvania. The diamond and area where it's recessed is believed to be a later addition. Nobody remembers what the original looked like. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Help determining insignia on family ring. </TITLE>
+<DATE> 2018-04-08 18:49:38 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-05 20:32:45 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Is it a managed, or unmanaged disk? Unmanaged disk backups are incremental, whereas managed are full. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-03 06:15:16 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Most major cloud services have, or will soon have a managed Kubernetes service. If you've encapsulated everything within Kubernetes, you can deploy to any cloud service with ease. The cloud provider - Amazon, Google, or Microsoft - effectively becomes transparent to your app.
+
+Consider cloud migrations, or a customer wanting to use a separate cloud for DR. Kubernetes makes it simple - use the vendor's managed service, and your existing infrastructure-as-code. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-29 22:47:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Storage accounts have [throughput](https://docs.microsoft.com/en-us/azure/storage/common/storage-scalability-targets) and size (500 TB) limitations.
+
+Although there are hot, cool, and archive access tiers - corresponding to S3, S3-IA, and Glacier - there are no lifecycle policies.
+
+The Azure equivalent of `aws s3 sync` is [AzCopy](https://docs.microsoft.com/en-us/azure/storage/common/storage-use-azcopy), and leaves a bit to be desired. For example, you cannot select files to exclude - you need to build that logic yourself. Annoyingly enough, there is pattern matching for files to include - go figure... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-25 16:21:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I've worked in the cleared space since 2012, and am working through a potential transition to the private sector. PM me if you want details. [Here's a similar post](https://www.reddit.com/r/nova/comments/81rphf/working_in_it_would_i_be_foolish_to_let_my/) that I wrote several weeks ago. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-19 23:19:56 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Nope - need to rebuild the VM from the SQL Server image. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-17 05:24:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> As a UMBC graduate, I never expected to see us in the NCAA. Well done, alma mater. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-16 03:06:25 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> What amount was the check? Subtitles covered it. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-16 00:51:44 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> No luck - complains that it wants a string. The problem boils down to, `if` needs a string, but `DependsOn` expects an empty array. I might need to bite the bullet and accept /u/tamstar1234 's suggestion. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-15 22:18:14 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I haven't, but this is a massive resource, so I was hoping to avoid that. DependsOn will accept an empty array (e.g. `"DependsOn": []`, but I cannot get it to accept one within the context of `if()`. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Using Azure conditions within a DependsOn array. </TITLE>
+<DATE> 2018-03-15 19:10:19 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm enhancing a VMSS ARM template to deploy public and private scale sets, based on conditional logic. Azure [recently introduced](https://azure.microsoft.com/en-us/blog/create-flexible-arm-templates-using-conditions-and-logical-functions/) the capability to set conditions for resource attributes, instead of just the resources themselves.
+
+In short, what I'm trying to do is this:
+
+1. If the isPublicVmss parameter is true, wait for the public IP address to finish provisioning.
+2. If it is false, the DependsOn array should be empty.
+
+For the life of me, I cannot get this past the parser. `DependsOn` needs to be an empty array ([], not [''] or [""]), or contain a valid resource ID. I have tried varying combinations, but nothing gets past the parser.
+
+`"dependsOn": "[if(parameters('isPublicVmss'), array(variables('pipId')), variables('emptyArray'))]"`
+
+`"dependsOn": "[array(if(parameters('isPublicVmss'), variables('pipId'), ''))]"`
+
+I also tried the formatting below, but cannot properly escape the empty array for the value false. `\[\]` doesn't do the trick, hence my earlier attempt at using the emptyArray variable.
+
+`"dependsOn": "[if(parameters('isPublicVmss'), [variables('pipId')], [])]"`
+
+I realize I can create two separate resources, with a condition that applies to the entire resource. However, I'd prefer to keep the template size down, and honestly find this format to be more readable.
+
+**Edit**: DependsOn hates being a variable. See below.
+
+`"ipDependency":  []`
+
+`"dependsOn": "[variables('ipDependency')]"` </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-14 20:32:39 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Paraphrased, because I cannot find the original source...
+
+"To my son, Philip Bevan, five pounds - owed to me by the said Philip Bevan." </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> The most unhelpful document that I've found... </TITLE>
+<DATE> 2018-03-10 10:07:16 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  Name: Ellen Colligan
+
+ Father's name: Mr. Colligan
+
+ Mother's name: Don't know
+
+Sigh </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-05 02:39:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> My fourth great-grandfather was disowned by his father for worshiping as a non-conformist. I thought it impossible to identify his parents - then Google Books digitized an obscure 19th century Baptist magazine, which included a two page biography. Hooray. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-03 23:02:16 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I have tried this route, applying to Amazon directly. Although they're following DevOps practices, they're extremely limited in terms of what services they can leverage. No container or serverless usage - the areas that I'm looking for. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Working in IT. Would I be foolish to let my clearance go in this area? </TITLE>
+<DATE> 2018-03-03 18:53:02 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I have a high-level clearance, and have worked in the cleared space since I graduated in 2012. Cleared work is all I know, so I'm seeking a second opinion - would I be foolish to let my clearance go in this area? Long story short, I'm working in cloud computing (AWS and Azure), and have become frustrated with the government's slow adoption of the cloud and DevOps practices.
+
+Government cloud implementations are far behind commercial environments, and I'm considering transitioning to a commercial environment to keep my skills current^1. However, the tremendous amount of Federal contracting in this area (e.g. Dulles Technology Corridor) gives me pause. Furthermore, I realize that the OPM backlog is massive, and if I lose my clearance, returning to cleared work would be difficult.
+
+Any second opinions? Is the clearance valuable enough to suck it up, and wait out government cloud adoption?
+
+1. To place this in perspective, I have no container (Docker, Kubernetes, etc.) or serverless experience, and cannot find any project that would provide it. I'm working through Udemy courses and side projects, but I'd hate to become the stereotype whose skills are tremendously out of date.
+
+**Edit**: Wow, this post attracted more attention than I thought it would. Thank you, everyone, for your insight.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Virtual network gateway does not appear in NIC's effective routes. </TITLE>
+<DATE> 2018-02-27 02:32:33 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> In our environment, I have two types of VMs - ones powered on 24/7 (e.g. domain controller) and others that are deallocated outside business hours. For any VM that powered on today, the route to the virtual network gateway is missing. I have submitted a ticket to Microsoft about this, but haven't received a response yet.
+
+[This](https://social.msdn.microsoft.com/Forums/azure/en-US/964b0724-cfb8-45c0-908e-a0c4ca3b7c65/virtual-network-gateway-effective-route-missing-for-new-vm-but-present-on-other-vm?forum=WAVirtualMachinesforWindows) is essentially the problem I'm experiencing. Has anyone else experienced and resolved this issue in the past? I've tried the following - to no avail - and would welcome any additional suggestions.
+
+* Reviewed NSGs for deny rules.
+* Stop/start VM to place it on a different host.
+* Resize VM, in an attempt to reset the networking state.
+* Reset the virtual network gateway.
+
+Linux VMs are functioning perfectly fine. Only Windows VMs are affected, which made me think a security control (e.g. GPO or Windows Firewall) would be the culprit. Someone correct me if I'm wrong, but I think effective routes do not take OS-level configuration into consideration. It is virtualized hardware, after all.
+
+Yes, yes, I realize the ideal state is to adopt ephemeral infrastructure and rebuild your servers when this happens. Unfortunately, I'm working with a client that is distrustful of DevOps practices and the cloud, plus working with many subteams who refuse to adopt DevOps practices. Woe is me.
+
+**Edit**: If I manually define the route in UDR, everything starts working again. WTF?!
+
+**Edit II**: Microsoft has tentatively flagged this as a glitch, and is escalating it up the engineering chain. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Weekend parking at Union Station? </TITLE>
+<DATE> 2018-02-20 02:53:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I haven't been to Union Station in awhile. Can someone refresh my memory about the parking situation on the weekend? Is there sufficient space in the attached parking garage, or am I better off Metro'ing in? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-17 23:34:58 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> If it's only available to RootsMagic, then it's not a public API. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-17 19:06:48 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> As a fellow developer, I wish Ancestry had a public REST API... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-14 23:21:33 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This is scaling, which is a critical part of cloud workloads. However, you're vertically scaling (increasing the power of a single node), whereas you should be horizontally scaling (increasing the number of nodes). You can coordinate scaling with auto-scaling groups (ASGs) and CloudWatch.
+
+By default, CloudWatch monitors only host-level metrics (CPU utilization, disk read/writes, etc.), but you can send custom metrics to CloudWatch. Once the metrics are available in CloudWatch, you can use them as triggers to scale in or out. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-14 22:21:25 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> AWS Directory Services is a managed instance, wherein you don't have access to the Windows Event Log. If this is a hard requirement, you need to host Active Directory on an EC2 instance. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-11 20:19:40 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> aCloudGuru prepares you to pass the certification, whereas LinuxAcademy will prepare you for an actual role and the certification. That applies to all of their AWS courses. For DevOps Professional, I found ACG to be more than sufficient and didn't bother with LA. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-11 05:59:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> My bad. I confused the capabilities with Azure's Key Vault. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-11 01:33:03 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Store them in KMS, and grant your instances an IAM role with appropriate access.
+
+Configure your application to pull keys from KMS. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-03 20:32:54 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I wish it were that easy. The perceived lack of security controls in the runtime environment (see comment by /u/myron-semack) would be the showstopper there. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-03 15:58:47 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  these tomcat users are coming from a managed datacenter environment where they were not allowed sudo and had to open ServiceNow tickets so someone else could make every single change. Moving them to AWS and allowing them to admin their own boxes if they want was so thrilling to them.
+
+Yeah, I implemented this for another client in 2012. It was wonderful at the time, but it is frustrating to see other clients in this primitive state in 2018. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-03 15:46:45 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> That's the insight I'm seeking; thank you. AWS could FedRAMP all the services in the world, but it doesn't matter if infosec doesn't understand it, or the government doesn't perceive a use case for it.
+ Realistically speaking, do you think it'll start improving in the near future? What will it take? At this point, I'm considering transitioning to a commercial environment to keep my skills current. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-02 23:23:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  The infosec people just see that as some sever we can't see, touch or control is ingesting all our special stuff.
+
+This describes my current project to a tee. Sigh Infosec will not grant approval to any PaaS capabilities or immutable infrastructure. We're forced to architect to an on-premises model in the cloud. I cannot imagine how they'd react to anything serverless. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-02-02 22:06:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Oh, I'm well aware that serverless is tremendously popular in the commercial space. But the public sector is hesitant and slow to adopt anything new. I haven't seen any interest in adopting containers, much less serverless. I'm hoping my experience isn't universal, and there is *some* modernity out there. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Any public sector clients leveraging serverless? </TITLE>
+<DATE> 2018-02-02 20:58:49 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I live in northern Virginia, where work of a certain nature is plentiful. I want to transition to serverless. I know API Gateway and Lambda are available in GovCloud, and probably in higher environments as well, but are any public sector clients actively leveraging it?
+
+Long story short, my firm is seeing no clients adopt serverless, and few adopt container technologies. I would hope that's not the case across the entire public sector, but am curious to get other viewpoints. Feel free to PM if you're not comfortable posting publicly. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-31 04:28:11 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Ha! Someone walked out. Does someone know who it was? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-31 03:28:57 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Inkwells. Boehner had it too. [Link](http://www.newsweek.com/history-silver-thing-front-boehner-300917). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-31 03:17:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Someone needs to cut Trump's microphone during his clapping. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-31 01:46:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> PowerBI is intended as the SaaS replacement for SSRS. Aside from that, provision a SQL Server VM from the Azure marketplace, and have an Azure Automation document power on/off at times it is not needed. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-30 05:15:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> For the most part, yes. All matching will command a stupendous price. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-30 03:05:57 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Oh, jeez... I can purchase a new Colt Series 70 for less. I realize the GI-era examples command a premium, but I had hoped CMP's offerings would be below market value - again, like their Garands. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-29 23:48:48 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I concur with /u/frgiaws scripting approach, but any reason you don't have immutable infrastructure? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-29 23:47:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm hoping condition descriptions and prices will be coming soon... Granted, CMP will not be selling for some time. I hope the prices will be comparable to Garands, but I could see a service grade M1911 being $1,000.00. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-26 02:49:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Windows systems use Bitlocker; Linux, DM-Crypt. Storage account encryption is AES 256. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-26 02:17:41 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> No guarantees, but try: Select the VM  Reset password  Reset configuration only.
+
+Adopt infrastructure-as-code practices and re-provision your VM when this happens. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-26 00:47:49 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Encrypt with Key Vault. The VM will not successfully boot unless the encryption keys exist in KV. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-26 00:12:56 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> They want to vet an on-premises style IaaS stack before considering any PaaS offerings or cloud-native practices. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-25 03:29:33 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> That's the ideal setup, but there's a tremendous amount of resistance from the client security office. Sigh </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> You cannot rename existing resources. When will this become a supported feature? </TITLE>
+<DATE> 2018-01-25 00:54:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> To me, it is mind-blowing you cannot rename existing resources. If you're trying to standardize existing resources, it becomes impossible to adopt a universal naming convention. To an extent, this makes sense. In many cases, the object name becomes a DNS name and is referenced in the object's resource ID.
+
+What doesn't make sense is why the Azure engineers chose the resource name to be the unique identifier (primary key). How did it pass review? Create a UUID instead! Reference only the UUID in the resource ID. Whenever someone chooses to rename an existing object, check whether the DNS name is reserved, just as with the initial provisioning. 
+
+Judging from [this post](https://feedback.azure.com/forums/34192--general-feedback/suggestions/19048513-rename-resources-in-azure-resource-manager-or-powe), it is not an uncommon request, but frustrating that Microsoft painted themselves into a corner with this. I can't imagine it's easy to reverse this design decision. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-24 04:16:47 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> A grave rubbing will erode the stone, and the inscription.
+
+In regards to cleaning, the important bit is to use a brush with bristles softer than the stone. If you're applying excessive pressure while scrubbing, you'll erode the bristles instead of the stone. Pressure washers or wire bristle brushes are a major no-no.
+
+Here's the process I follow -
+
+1. After purchasing the D2, buy yourself a one gallon pump sprayer and a small spray bottle. A pump sprayer will ensure the water pressure doesn't damage the stone. Fill the one gallon with distilled water, and the smaller bottle with D2.
+
+2. Wash down the stone surface with distilled water. Spray a liberal amount of D2, and wait 10 - 15 minutes for the chemical reaction to kick in. While waiting, wave off curious passers-by who wonder what the heck is going on.
+
+3. Keep the stone surface wet throughout the process. Start scrubbing the D2'd stone. Your brush will get dirty fast; periodically wash it off with the pump sprayer. Once the stone is scrubbed, wash everything down with water.
+
+Rinse and repeat.  I do three passes at most.
+
+D2 leaches out the biological contaminants in the pores of the stone. Even after you've washed it, the stone will continue improving over time. For example, the headstone above looked like granite immediately after I washed it. A year later, it looked like marble. The stone may turn odd colors in the interim period - blotches of brown or orange in my experience. It disappears in time. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-24 03:41:42 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Here's my suggestion - get the biological growth off his headstone, and read the remainder of the inscription. Don't power wash it.
+
+Buy yourself a gallon of [D2 Biological Solution](http://www.d2bio.com/), a natural bristle brush, a pump sprayer, and git 'er done. You'll need distilled water too. Using a brush with bristles weaker than the stone material will ensure you don't erode the stone or its inscription.
+
+Here's an example with my ancestor's monument - 
+[Before](https://images.findagrave.com/photos/2010/197/55057700_127938415268.jpg) / [After](https://images.findagrave.com/photos/2016/283/55057700_1476118182.jpg). If you want steps for the process that I follow, let me know. You might luck out like I did - that headstone is the only source that discloses Thomas' father's name. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-23 23:07:17 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Have the ASG lifecycle hook trigger a Lamda function that includes the SSM module. Using SSMs RunCommand functionality, invoke a script to shutdown the Windows service and complete any remaining work.
+
+Ensure your EC2 instance has an IAM role with permissions to modify lifecycle hooks. Once the aforementioned processing work is complete, have your script transition the lifecycle hook to Terminating:Proceed.
+
+**Edit**: You beat me to it! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-20 07:45:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Haven't tried it personally, but [this documentation](https://docs.microsoft.com/en-us/azure/site-recovery/site-recovery-sql) seems to describe your use case.  Long story short, use Azure Site Recovery to failover from on-premises to the cloud. I assume you'll host SQL Server on a VM, and won't use Azure SQL Database. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-20 06:23:26 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> We do expect better from you, Mitch. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-20 05:42:54 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> In all seriousness, does C-SPAN not have HD cameras? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-20 05:32:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Take a look at Schumer - he's reviewing and editing something right now. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-18 21:18:47 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Shots fired. [This thread](https://www.reddit.com/r/AZURE/comments/7r1r4p/migrating_sql_db_to_azure/) about needing retry logic for Azure SQL Database queries surprised me. I'd expect that for a new technology, but not for something marketed as a SQL Server drop-in replacement... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-15 02:00:09 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Microsoft's documentation](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/sql/virtual-machines-windows-sql-server-pricing-guidance) - particularly the BYOL section - covers everything you should know. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-15 01:44:47 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The SQL Server image functions like any other VM.
+
+If you're using enterprise edition, consider your licensing costs. If you're using it for an extended period, purchasing a license directly from Microsoft may be less expensive than paying Azure's per-hour licensing. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-14 04:51:14 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm an old fogie who prefers a physical book in my hands. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Any bookstores with Fire and Fury in stock? </TITLE>
+<DATE> 2018-01-14 02:05:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This feels like a repeat of people purchasing NES Classics or eclipse glasses...
+
+Anyone know of stores with copies available? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-14 00:26:03 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> In an ideal world, your CMDB should be your Git repository. Everything should be infrastructure-as-code. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-14 00:03:42 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This is my line of thinking as well. Just want to ensure I'm not missing anything obvious. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> How to handle AD Group Policy from a DevOps perspective? </TITLE>
+<DATE> 2018-01-13 23:52:51 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> To provide background about my architectural predicament -
+
+I'm working for a client that is distrustful of Azure, and refuses to accept any PaaS offering, excluding Azure Storage. We're forced to architect to an on-premises model in the cloud. Yuck. I'm applying what DevOps practices we can - ARM templates, Ansible playbooks (would've picked Chef in retrospect), and storing everything in Git. It's a far cry from what'd I prefer - all PaaS, and everything controlled through ARM templates and CI/CD.
+
+All of my prior experience is with the standard "cattle, not pets" immutable infrastructure model. I miss it. :'(
+
+We're hosting AD/DC/DNS on a WS2016 VM. Where I'm puzzled is how I should be treating group policy. The obvious answer is to integrate with the client's existing AD, 
+and reuse their group policy. Not an option, says the client security office. I realize that group policy involves a bunch of clicking about (manual configuration), and cannot be persisted to version control. I'm open to suggestions about how I should be handling this.
+
+Sometimes I think I'm better off finding another project. :-)
+
+ "I may know nothing about the cloud, but I know our crappy data center is more secure!" - My client's line of thinking </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-13 06:27:20 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I found DevOps to be significantly easier than Architect. One issue with the architect exam is, it's old - some answers involve obsolete services like Data Pipeline, for example.  Planning to take Big Data and Networking once I receive the Azure certifications... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-13 02:05:43 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Have you considered Redshift or Athena? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-12 02:39:38 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> It's not available until Monday. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> AWS has re-released the security specialty beta exam. </TITLE>
+<DATE> 2018-01-10 02:06:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-07 21:52:44 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> To avoid confusion... In the AWS realm, EBS typically refers to Elastic Block Storage, which is typically used as VM storage. Judging from your description, you'll be using Elastic Beanstalk, which is abbreviated as EB.
+
+In regards to your SQL Server database, you'll want to host it on Relational Database Service. ~~There is one "gotcha" - you cannot increase the SQL Server database sizes post-provisioning. Be sure to account for future growth.~~
+
+Configure the database as multi-AZ for high availability. RDS does not have the "elastic pool" concept. You can configure RDS to retain automated backups for 35 days. Manually initiated backups are retained indefinitely.
+
+The AWS equivalent of blob storage is S3. There is no size limit to S3, like the 500 TB limit with storage accounts. The AWS equivalent of shared access signatures is Security Token Service (STS). If you're planning to leverage any identity providers, use Cognito.
+
+Embrace infrastructure-as-code. If you used ARM templates in Azure (my condolences), the AWS equivalent is CloudFormation. It is much easier to work with, and the documentation is far superior.
+
+**Edit**: Strikethrough'd text is no longer valid. Thanks, /u/joelrwilliams1! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-01-02 02:01:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Agree in regards to Azure Files. But keep in mind that premium storage is not supported ([link](https://docs.microsoft.com/en-us/azure/storage/files/storage-files-faq)):
+
+ **What storage tiers are supported in Azure Files?**
+
+Currently, Azure Files supports only the standard storage tier. We don't have timelines to share for premium storage and cool storage support at this time.
+
+ *Note*
+
+ You cannot create Azure file shares from blob-only storage accounts or from premium storage accounts. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> TIL of the Trent Affair, which threatened a war between the United States and Great Britain...during the American Civil War. </TITLE>
+<DATE> 2017-12-23 01:13:51 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-22 14:49:35 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  it looks like the elastic transcoder runs externally, so the lambda just has to start the job.
+
+Agreed; I should have made that clearer in my original post. Thanks for the clarification! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-22 03:20:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Have your video upload to one bucket.
+
+Invoke a Lambda expression on the ObjectCreated event, and use the AWS API to call Elastic Transcoder to compress the video as needed. Chances are this will exceed Lambda's five-minute limit. That being said, I haven't used Elastic Transcoder before, but imagine there's a configuration option to export the compressed video to a separate S3 bucket.
+
+Funnily enough, the AWS documentation for Elastic Transcoder describes almost exactly this scenario, minus the Lambda bit. [Here's the link](http://docs.aws.amazon.com/elastictranscoder/latest/developerguide/gs-2-create-s3-buckets.html). Setup a lifecycle policy in the "upload" bucket to delete the original files after a day. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-19 06:20:12 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Inter-library loan. Have your local library arrange to have it sent to them.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-19 03:49:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm up for it, and camping as well! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-16 20:14:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Interesting. To the best of my knowledge, my family has no connection to Northumberland County. This ancestor, and his family and descendants, remained in Schuylkill County for generations, and the census records indicate Cornelius never lived there.
+
+I searched the 1870 census for any Rakers living in Schuylkill County, and found no pertinent results. I suppose it could be a cousin or sibling, who also worked as a itinerant photographer... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-16 16:43:17 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> No markings on the frame. 386 Raker - which seems to be an annotation by the photography studio - is written on the back. The number and name has no significance to the family.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Help dating an ornately framed photo. </TITLE>
+<DATE> 2017-12-16 00:54:42 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> In the family archive is a [mystery photo](https://i.imgur.com/Xzpic0o.jpg) that is [matted with red velvet](https://i.imgur.com/WmAKJ1I.jpg), and [framed over and over again](https://i.imgur.com/VdTCpiI.jpg). My impression is that it's constructed as a memorial to someone beloved. Nobody remembers who he is, or where the photo originated from.
+
+The high contrast suggests to me that this is a copy. What period do the clothes and hairstyle suggest?
+
+Our suspicion is that this is an Irish immigrant who died in Pennsylvania in 1869, aged 27 years old. Aside from his son, we have no photos of the Irish immigrant's immediate family. Here ([1](https://i.imgur.com/8ZPWe8x.png), [2](https://i.imgur.com/sNVrktO.jpg)) are a couple photos of his son. Does anyone see a family resemblance? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-15 02:25:40 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Solved! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> [Chinese?  English] Inscription at the top of this artwork. </TITLE>
+<DATE> 2017-12-12 01:12:37 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> My father bought this overseas decades ago. What does it represent? </TITLE>
+<DATE> 2017-12-12 00:23:04 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-10 21:57:10 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Bought a Ruger 10/22 on Black Friday. Installed a USGI sling, removed the factory sights, and will probably replace the factory trigger with a [BX](https://www.midwayusa.com/product/534496/ruger-bx-trigger-guard-assembly-ruger-10-22-25-30-lb-polymer-black). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-10 20:53:35 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I attended [the one in May 2016](https://www.reddit.com/r/VAGuns/comments/4id8t2/the_cove_meetup_group_pic/). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-10 18:34:13 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah, I live within five minutes driving distance of the NRA range. I attended the inaugural /r/VAGuns meetup at The Cove, and had a good time; establishing something similar for Appleseed would be fun. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-10 16:45:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Unfortunately, it sold out before I could purchase a ticket... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Anyplace where I can buy Tech Sights locally? I live near the NRA range in Fairfax. </TITLE>
+<DATE> 2017-12-07 22:50:08 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm local to the NRA range in Fairfax, and am planning to take an Appleseed course next week. Is there anyplace within reasonable driving distance that sells Tech Sights? I would purchase them from Amazon, but am unsure whether it'll arrive in time. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-30 00:28:39 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> With the introduction of EKS and Fargate, are there any remaining use cases for ECS? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-27 21:53:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Is managed Kubernetes confirmed yet? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-09 19:12:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> My project has this requirement as well, and I asked [exactly this question](https://www.reddit.com/r/AZURE/comments/7am3dk/azuretoazure_failover_without_site_recovery_any/) several days ago. I also spoke with a Microsoft architect, who didn't have any other immediate suggestions. Long story short, it will be a pain. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-08 03:23:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> A ray of sunshine on an otherwise rainy day. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-04 02:50:18 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The support engineer confirmed that managed disks were on the roadmap, but encrypted disks were not. `AzCopy` would probably accomplish my goal, but there are a couple concerns...which I'll probably test tomorrow:
+
+1. I'm relatively new to Azure, but I cannot locate the VHD files that Azure Backup creates. I assume I have no visibility into these, and need to copy the "current" VHD in the storage account.
+2. Copying speed. Can I copy the VHD of a currently running VM? 
+3. Unsure whether I can provision a VM from a VHD that was encrypted in another region.
+
+Thank God I procrastinated in our migration to managed disks, otherwise I'd really be screwed. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-04 02:07:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Re-phrased the post. Our encryption requirement prevents from using ASR; Azure Disk Encryption is not supported.
+
+I was surprised to see that managed disks are not supported either. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Azure-to-Azure failover without Site Recovery. Any experience attempting it? </TITLE>
+<DATE> 2017-11-03 21:26:04 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Client pulled a DR requirement out of thin air, but our encryption requirement prevents us from leveraging Azure Site Recovery. We're using Key Vault to encrypt VM VHDs, and according to the [compatibility matrix](https://docs.microsoft.com/en-us/azure/site-recovery/site-recovery-support-matrix-azure-to-azure), Azure Disk Encryption (ADE) is not supported for failover. I had a conversation with an Azure support engineer to verify that this has not changed.
+
+My second thought was, perhaps Azure Backup allows you to restore VMs in a different region. Unfortunately, not the case.
+
+Ideally, all of our infrastructure would be in ARM templates, and DR would be as simple as `New-AzureRmResourceGroupDeployment`. Due to numerous circumstances beyond my team's control, we couldn't infrastructure-as-code'ify everything, so this is not an option.
+
+Cost dictates cold DR.
+
+Honestly, the only thing I could think of, was to periodically download VHDs from the primary region's storage accounts, and upload it to the secondary region's storage account. This strikes me as a terrible idea, so I'm open to any other suggestions. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-10-30 05:41:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> AWS does not indicate what amount of storage a snapshot uses. However, the snapshots only record written blocks, and are incremental. For additional detail, check out the [documentation on EBS snapshots](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSSnapshots.html). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-10-29 02:40:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Serverless certification. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-10-23 18:23:03 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I had a similar question several weeks back. [Here's the post](https://www.reddit.com/r/aws/comments/6yq2r9/aws_sam_vs_serverless_framework/). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Starting to run. Is this actually a good starting point? </TITLE>
+<DATE> 2017-10-20 04:05:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-10-17 01:45:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yes - the snapshot description will read, `Created by CreateImage(i-*) for ami-* from vol-*` </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-10-16 04:57:29 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> My first GitHub contribution! Open to any comments or suggestions. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> GitHub - Lambda function to delete backing snapshots when an AMI is deregistered. </TITLE>
+<DATE> 2017-10-16 04:57:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-10-13 23:10:20 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> As of 5:10 pm, the Falls Church location on Arlington Blvd. has about 13 left. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-10-13 22:18:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Reston and Chantilly locations are sold out as of 4:15 pm. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-10-09 16:55:12 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> * Setup SNS notifcations to notify you when you approach service limits.
+* Create a Lambda function to periodically rotate IAM keys.
+* Setup CloudTrail alarm for root account login. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-09-15 03:14:57 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> He's probably referring to Blue Ridge Arsenal. I was raised around firearms, and will declare without a moment's hesitation, their RSOs are a pain.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-09-13 05:51:11 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The [Wheaton station elevator](https://www.youtube.com/watch?v=UJKvdRujmQw) is the worst... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-09-13 04:35:37 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> My sister-in-law has an AncestryDNA test, and has enlisted me to help locate her birth family. Any suggestions? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-09-12 04:37:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Did anyone else read this headline as:
+
+ Doctor Who helped find Bin Laden's remains in Pakistan prison </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-09-08 20:42:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Try posting to the Association of Moving Image Archivists listserv (AMIA-L; [link](http://lsv.uky.edu/archives/amia-l.html)). There are archivists there from throughout the world. Unfortunately, this sounds like another early television show where the network junked the tapes. Best of luck. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> AWS SAM vs. Serverless Framework. </TITLE>
+<DATE> 2017-09-07 22:57:15 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Curious to poll the /r/aws community. What are you using for your serverless projects? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-09-06 22:03:29 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> You need to create a [Lambda deployment package](http://docs.aws.amazon.com/lambda/latest/dg/nodejs-create-deployment-pkg.html) that contains your npm dependencies. The Lambda execution environment supports only Node v4.3.2 and 6.10.3 ([link](http://docs.aws.amazon.com/lambda/latest/dg/current-supported-versions.html)). Assuming those versions are supported by node-xlsx, there's no reason it shouldn't work.
+
+Sounds like you're new to Lambda. A couple things to keep in mind:
+
+**Storage**
+
+Lambda supports  500 MB in the `/tmp` directory ([source](http://docs.aws.amazon.com/lambda/latest/dg/limits.html)). However, keep in mind that it is ephemeral. Don't store something in Lambda, and expect to access it in another invocation. Anything that needs to be persistent should be stored in S3, DynamoDB, etc.
+
+**Configuration**
+
+You can configure the amount of memory (max 1,536 MB), and time allocated (maximum five minutes) to your Lambda function. You can use [lambda-shell](https://github.com/iopipe/lambda-shell) to poke around and see how Lambda environments are configured. It's a container environment, but not Docker. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-08-20 17:11:44 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Honestly, you're probably out of luck. I scored a pair yesterday, standing outside the National Air and Space Museum at 9:00 am. Your best bet is to do likewise tomorrow. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-08-14 05:16:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Random thought - what if the child is a dwarf, and Cersei dies like Joanna? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> The Gun Dude in Falls Church is closing. </TITLE>
+<DATE> 2017-08-10 00:14:42 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-08-09 02:17:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> No. Anything involving EC2 (VPS backbone) should be stateless. Anything stateful, store in a persistent data store - like RDS or S3. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-08-07 20:29:45 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Costs will vary slightly, based on what region your infrastructure is in. For purposes of this estimate, we'll assume N. Virginia. **Pro-tip**: Don't host anything in N. Virginia. It is the oldest region, and experiences issues frequently.
+
+**Get requests (assumes maximum traffic)**
+
+The charge is $0.004 per 10,000 GET requests. ([source](https://aws.amazon.com/s3/pricing/)). Based on your requirements (300 x 6 x 20,000), you'll have 36 million GET requests/day. This equates to $14.40/day or $432.00/month. Look into AWS' CDN ([CloudFront](https://aws.amazon.com/cloudfront/)) to reduce cost.
+
+**Storage costs**
+
+0.023 per GB. Insignificant for your purposes. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-08-04 04:40:08 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Best effort...
+
+ Dear Mrs. Leicht,
+
+ I've been keeping track of you for a long time. I really mean it. Found out where you work. I know where my daugher goes to school. I've watched for a long time now. Sorry I didn't write sooner. I want to help to support my child. I [have?] not married yet so that's all the more I want to help [illegible] to your house next week. I want to meet your family and my daughter. I want to make sure [illegible] and that's why I'm sending it to where you work. I had to have a few drinks to write you but I'm not a drinking man. I will be seeing you next week. Sure I can't [illegible] you work [illegible]. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-08-01 21:27:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Ready yet? Get set. It's all that! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-07-26 20:29:08 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> People are still using EC2 Classic? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-07-17 04:10:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yep. [Here's the clip](https://www.youtube.com/watch?v=VKPEEIuU0to) from S4E3.
+
+"And they'll both be dead come winter." - The Hound </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Is ansible-pull available on Windows? </TITLE>
+<DATE> 2017-07-13 15:45:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> We're using Ansible for configuration management, and I planned to use `ansible-pull` for everything.
+
+How do we configure `ansible-pull` for a Windows VM? Someone correct me if I'm wrong, but I'm  under the impression that `ansible-pull` is available only for Linux. The documentation seems lacking on this.
+
+We would be running playbooks against Windows Server 2016, if that makes any difference. I realize we can probably install Cygwin, but are there are more Windows-friendly solutions? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> How does a Walther PPQ compare to the Steyr M9? </TITLE>
+<DATE> 2017-07-11 00:41:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm considering the purchase of a polymer 9 x 19mm to complement my CZ 75B. I'm stuck between these choices. The only comparison I can locate is on [Steyr Club](https://www.steyrclub.com/threads/steyr-l9-a1-compared-to-walther-ppq-m2-5-inch.10834/), which seems inherently biased.
+
+The Luger-esque Steyr grip is intriguing, but I imagine there's a better aftermarket for the Walther. Have any Gunnitors shot both, and can provide a fair comparison? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-07-10 18:44:42 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Create a CloudWatch event that triggers when a new instance is launched into an auto-scaling group. Trigger a Lambda function off this CloudWatch event, and update your external list. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-07-07 01:04:25 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Try [The Gun Dude](https://thegundude.com/) in Falls Church. Very personable and down to earth.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-07-04 02:31:27 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Alas, Fresh Prince was recorded on standard definition videotape - not film. No HD for you! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-06-27 03:00:49 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> How bad is it? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-06-15 00:32:02 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> And the world rejoiced. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-06-12 02:44:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The "Featured Actress in a Play" presenter...who's the person rocking the bowl cut? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-06-10 18:20:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Got it. FWIW, I have all the AWS certifications (save for the recently released specialty ones), and am not new to the cloud ecosystem. Nevertheless, would you suggest LinuxAcademy as a better training provider? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-06-09 21:49:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm working to study for the 70-532, 533, and 534 exams. Does anyone have comments on the [Udemy courses by Scott Duffy](https://www.udemy.com/70532-azure/learn/v4/content)? Sufficient to pass the exam, or should I try something else? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-06-07 01:54:13 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Here's the feature request](https://feedback.azure.com/forums/217321-sql-database/suggestions/5537689-allow-sql-database-to-join-virtual-network-vpn). On my project, this is a showstopper from a security perspective, as everything needs to be privately routed. Frustrating. Not to be an Amazon fanboy, but AWS has had RDS and VPC integration since Day 1.
+
+Virtual network integration with several PaaS services (Azure SQL Database, Azure SQL Data Warehouse, CosmosDB) seems to be a complete afterthought for Azure. Does anyone know why? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-06-06 01:40:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> It does store templates in an S3 bucket, but CloudFormation is not aware of those prior versions. Any revert to a prior template version, you treat as a new stack update.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-06-04 20:19:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> And [here's the clip](https://www.youtube.com/watch?v=iyTsMTPExWA feature=youtu.be t=3m18s). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Never learned to swim. Any suggested resources? </TITLE>
+<DATE> 2017-06-02 22:19:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I love being on the water, but need to learn to swim. Better late than never. Anyone have resources to suggest, ideally exclusive to adults? Fairfax or surrounding area preferred. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> James and the Giant Impeachment </TITLE>
+<DATE> 2017-05-20 16:03:04 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-05-19 03:22:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Hoping this gets FedRAMP'd soon... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-05-17 16:21:38 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Jeffrey Lord? He was associate political director in Reagan's administration. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-05-16 06:13:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> He's probably talking about a child of Timothy Beckwith, who is rumored to be the illegitimate child of Lincoln's great-grandson.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-05-10 00:01:43 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> All aboard the crazy train! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Best soul food restaurants? </TITLE>
+<DATE> 2017-05-08 03:14:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm familiar with [Johnny Ray's in Ashburn](http://www.sultrysoulfood.com/), but what else is out there?
+
+**Edit**: No soul food restaurants west of Alexandria? I am disappointed. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-05-04 19:27:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Here are a couple photos ([1](https://upload.wikimedia.org/wikipedia/commons/8/85/John_Clem_-_Brady-Handy.jpg), [2](https://upload.wikimedia.org/wikipedia/commons/2/29/John_Lincoln_Clem.jpg)) of him in later years. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-30 02:16:39 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Aw, really? I wished downtown Hagerstown would get more businesses that can thrive. That area is struggling. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Your thoughts on Mayor Bruchey? </TITLE>
+<DATE> 2017-04-30 00:39:00 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I don't live in Hagerstown, but family does. Curious to hear Reddit's thoughts on Bruchey - my liberal family is not happy with him. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Bon Chon is coming to Hagerstown! </TITLE>
+<DATE> 2017-04-30 00:27:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I checked [Bon Chon's location search](https://bonchon.com/locations-menus/) and lo and behold, one is "coming soon" to Hagerstown. Rejoice! It'll be near the Maryland Theater, at the intersection of US-40 and N. Potomac St. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Any indication of when the specialty exams will be available again? </TITLE>
+<DATE> 2017-04-26 17:50:57 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm a 5/5 certificate holder, and am planning to study for the specialty exams. They're currently missing from the Kryterion site. Has anyone received word about when they'll be available again? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-26 03:44:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> It's about time. Let's go, Lambda! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Questions about Azure AD federation, and on-premises AD. </TITLE>
+<DATE> 2017-04-19 17:46:57 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm new to Azure, but familiar with AWS, and am trying to understand the federation capabilities of Azure AD. We're intending to create a domain on Azure AD, then register it as a sub-domain on an on-premises client network.
+
+My question boils down to, does Azure AD support federation services, or would this require provisioning a VM that contains AD? Ideally, we want to integrate Azure AD with the on-premises AD, sync the directories, then leverage Azure AD as identity federation for everything hosted in Azure.
+
+Is this possible? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> The opening chord to A Hard Day's Night. </TITLE>
+<DATE> 2017-04-16 02:55:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-14 04:12:54 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> David Palmer. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-11 20:47:47 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I don't think the summary, or detailed billing invoices include that level of detail.
+
+You could try enabling [VPC flow logs](http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/flow-logs.html), and [query them](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/SearchDataFilterPattern.html) for traffic going to/from your NAT gateway. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Recommendations for primary care doctor? </TITLE>
+<DATE> 2017-04-11 19:24:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I live in Fairfax, but don't mind traveling a fair distance. Any recommendations for doctors who accept Cigna insurance? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-11 18:43:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> It was several years ago, but I had a good experience with the [Clinical Skin Center](http://www.clinicalskincenter.com/) in Fairfax. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-11 17:13:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Have parameters in the master script, and feed them to nested templates as needed. Just my $0.02, but I separate my CFN scripts by AWS service or lifecycle - one template for VPC, another for EC2... I've found it to be a good way to avoid circular dependencies.
+
+AWS has [plenty of documentation](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/best-practices.html) about CloudFormation best practices. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-10 20:41:56 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> We're in a similar quandary with Azure. I feel unclean saying this, but...DNS on EC2. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-07 16:41:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> /u/AlexVastartis, you can order the marriage certificate from the [General  Register Office](https://www.gro.gov.uk/gro/content/). It'll disclose the date of marriage, groom/bride's fathers, and occupation. If you live outside the UK, expect arrival to take several weeks. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-30 20:14:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Missed the Windows bit. My bad... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-30 18:48:28 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Use Elastic File System instead. S3 is not intended to be mounted as a local filesystem, but use [s3fs](https://github.com/s3fs-fuse/s3fs-fuse) if you insist.
+
+**Edit**: This will not work for Windows platforms. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-30 18:28:14 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Oracle buying Accenture as a whole (LLP, AFS, Digital...) makes no sense whatsoever to me. Oracle buying a piece of Accenture, on the other hand... Perhaps they're interested in one of our recent acquisitions? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-30 05:52:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> He was, but I believe he was involved with Oracle prior to Agilex. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-28 21:15:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  Accenture was not aware of the exercise being run...at least not until now.
+
+If there's any truth to that statement - which I doubt - WTF is going on? The AFS CTO (Dominic Delmolino) is a former Oracle guy. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-28 20:54:03 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I read [David Grann's book](https://www.amazon.com/Lost-City-Deadly-Obsession-Amazon-ebook/dp/B001NLL414/) in one sitting. Cannot wait for this to be released. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Sir Patrick Stewart cosplaying as Kellyanne Conway </TITLE>
+<DATE> 2017-03-27 05:11:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> TIL Germany finished paying WWI reparations only seven years ago. </TITLE>
+<DATE> 2017-03-26 20:12:45 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-25 19:58:47 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I think I win this thread.
+
+* Irish immigrant walked into a blizzard, to search for a lost child. Although the child was located, my ancestor became lost himself, and froze to death - on Christmas Eve. The story was passed down for generations, until I found a newspaper article confirming it.
+
+* Welsh immigrant complained that he hadn't had enough exercise, and started to take lengthy walks in the morning. One day, he was gone longer than usual - he had hanged himself in his warehouse. One of his sons went insane several years later.
+
+* Grandmother's uncle died in infancy. The family called the doctor, who accidentally administered the wrong medicine, and killed the child. The mother believed he was drunk, and never told the husband, thinking the doctor would be killed.
+
+* Grandmother aunt's died from the Spanish flu. Apparently her condition was improving at one point, but nosedived. Her father was called at work, and asked to return home, to say goodbye to his daughter. When he arrived, she had already passed away.
+
+* Great-grandfather had an surgical operation,  but died from complications. According to my grandmother, she smelled liquor on the surgeon's breath, suspected he operated while inebriated, and inadvertently killed him.
+
+* Great-great-grandfather stepped off a trolley, and was immediately struck and killed by a speeding car. Happened on Thanksgiving Eve, while heading home for dinner. The driver was never identified or apprehended. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Rachael Lewis Bevan's death, probably c. 1850 - 60 in Pennsylvania. </TITLE>
+<DATE> 2017-03-25 16:49:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> How would I go about locating a record of when someone passed, specifically circa 1850 - 1860 in Pennsylvania? [This is her](https://familysearch.org/ark:/61903/1:1:M4HB-17K) in the 1850 Federal census. I cannot locate her in 1860, and assume she passed away or remarried.
+
+I suspect she attended the First Baptist Church of Pittston, and was interred in Forty Fort Cemetery. However, the cemetery and church records were irrecoverably destroyed. I checked Newspapers.com, and there is no mention of her in the available holdings.
+
+What other resources do I have? I checked the cemetery where all of her children are buried, but it flooded in 1972, and there is no headstone to be found. Several grandchildren were named for her. I could check the newspapers on microfilm at the [Carbondale Public Library](http://lclshome.org/b/carbondale-public-library/), but searching ten years for an obituary that may not exist would be a laborious task.
+
+I also reached out to a couple distant (3rd, 4th) cousins - no luck. The local historical societies were also unhelpful. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-24 05:37:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Road to Rome! I remember playing the [Operation Husky map](http://battlefield.wikia.com/wiki/Husky). You could land on the beach, sneak behind enemy lines, and capture the enemy base. From there, descend down the hill, taking the enemy's spawn points as you go, and it's all over. I miss that game.
+
+Only part that sucked was losing half the players when the servers rotated from BF1942 to Rome/Secret Weapons maps. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-22 15:20:15 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Honestly curious - what factors led to you hosting in cn-north-1? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-20 21:51:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Better safe than sorry! I've asked similar questions in other subreddits, and received downvotes. =[ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-20 21:34:18 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Sorry to thread-hijack, but how do people go about automating image configuration/creation on Azure? I'm an AWS guy, and have traditionally used SSM or Packer, but interested in learning the Microsoft way. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-19 17:20:33 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Context](https://youtu.be/h9kgu71d81U?t=1m15s). Look at Chuck's reaction for a good chuckle. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Chuck Berry and John Lennon, 1972. </TITLE>
+<DATE> 2017-03-19 16:35:43 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-19 02:37:24 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Any comments you could share about Big Data? That's the first specialty exam I'm planning to study for. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> TIL the inventor of the polygraph married the first person he interrogated. </TITLE>
+<DATE> 2017-03-17 23:33:27 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-13 15:57:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> 1. Each VPC is a logically separate virtual network. [Documentation link](http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Introduction.html).
+
+2. Depends. Will the client be logging into the account? If so, then create separate sub-accounts for each client. If not, then separate VPCs will suffice. Keep in mind that clients may want separate VPCs for development and production environments. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-13 09:57:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yes, but it'll require more services than only CloudWatch.
+
+1. Have your CloudWatch alarm publish to an SNS topic.
+2. Create a Lambda function triggered by that SNS topic.
+3. In your Lambda function, customize the message as needed, and send an email (SES, SendGrid, etc.).
+
+As a general rule, get used to writing Lambda functions to extend AWS behavior. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-10 17:34:53 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> You could try orchestrating something with [EC2 Simple Systems Manager](http://docs.aws.amazon.com/ssm/latest/APIReference/Welcome.html). Hypothetically, you could automate a process like this:
+
+1. Provision EC2 instance from AMI.
+2. Execute PowerShell script to install updates.
+3. Shutdown instance, and initiate AMI creation.
+4. Terminate EC2 instance.
+
+You could trigger this entire process from a Lambda function triggered with `cron`.
+
+Alternatively, look into [Packer](https://www.packer.io/). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-10 16:11:26 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Ensure your Lambda function has the following permissions:
+
+    {
+        "Version": "2012-10-17",
+        "Statement": [{
+            "Effect": "Allow",
+            "Action": [
+                "logs:CreateLogGroup",
+                "logs:CreateLogStream",
+                "logs:PutLogEvents"
+            ],
+            "Resource": "*"
+        }]
+    } </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-08 18:13:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Honestly, you should use ASGs for this. If you have to, deliver custom metrics to CloudWatch, to use as ASG thresholds.
+
+But in especial cases, look into [EC2 Scheduler](http://docs.aws.amazon.com/solutions/latest/ec2-scheduler/overview.html). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-08 16:33:47 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  Would a serverless architecture work here?
+
+Absolutely.
+
+ I now need more control over which user gets which images. Should I use RDS or DynamoDB to store metadata? How do I link DB records and S3 objects?
+
+Sounds like your data will be index-focused, in which case DynamoDB is the preferred choice. RDS will not scale as easily as DynamoDB. [This documentation](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GuidelinesForTables.html) can familiarize you with DynamoDB architecture concepts. Your user ID will probably be the partition key.
+
+Don't forget to account for [read and write capacity units](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.ProvisionedThroughput.html) (provisioned throughput) as well. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-07 15:52:38 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Talent fulfillment specialist. New joiners, or employees without an internal network work with them to find new projects. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-06 21:02:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> As an eight year old playing that, there was one phrase that infuriated me...
+
+"Let's find out what the mural means!"
+
+I hated Crete. But yeah, great game. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-06 18:43:27 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [This will help](https://en.wikipedia.org/wiki/Security_clearance#United_States) understand the clearance process. In short, it depends on what clearance level you have. As you proceed higher up the classification scale, you require a more frequent re-investigation:
+
+* Confidential - requires re-investigation every 15 years.
+* Secret - requires re-investigation every 10 years.
+* Top Secret - requires re-investigation every 5 years.
+
+Your clearance is deactivated if not in use, and can be reactivated prior to expiring. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-03 16:35:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> My apologies - I misspoke. [This post](https://www.reddit.com/r/aws/comments/5wqajg/cloudfront_with_redundant_s3_origins/dedrdk9/) does a better job of explaining the process. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-02 17:08:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Have a failover record set pointing to your two buckets. Point your CloudFront distribution to your Route 53 DNS.
+
+Essentially, you have it backwards. Create only one CloudFront distribution. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-01 04:25:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I hate to think who would voluntarily work in that program. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-01 03:54:27 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Victims of Immigration Crime Engagement? Your President, Steve Bannon, ladies and gentlemen. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-01 03:24:08 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Many states - Pennsylvania or West Virginia, for example - had a local economy dependent on coal thriving in the energy industry. As the country transitioned off coal, people's livelihoods were disrupted and local economies tanked.
+
+Folks want coal to return, because in their mind, their former economy and livelihood can be restored. However, people honestly need to train for new skills - information technology (IT), for example. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-28 21:48:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> True, but I was trying to keep the explanation simple. It is S3, and all other AWS services dependent on it. AWS runs on AWS - when something goes down, it tends to take several services with it.
+
+[Check this out](https://status.aws.amazon.com/). It'll give you an indication of how many AWS services rely on S3. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-28 21:45:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> If you're wondering what this means to a layperson, read on!
+
+Many companies - Imgur, Netflix, and Reddit, to name a few - host their infrastructure on Amazon Web Services (AWS). Think of AWS like your electricity.
+
+If your electricity goes out (AWS outage), and you do not have a backup generator, you're screwed. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-21 19:23:00 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The [response object](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/crpg-ref-responses.html) for a Lambda-backed custom resource includes a "status" attribute - which can be "SUCCESS" or "FAILED". Although I haven't leveraged custom resources extensively, why not add exception handling to automatically return a failed response? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-21 16:03:48 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Earth Treks offers an [Introduction to Climbing](https://www.earthtreksclimbing.com/md-va/crystal-city/instruction-earth-treks-crystal-city/) course that I would recommend. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-20 16:36:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Feel free to DM me! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-19 05:28:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> **Pros**
+
+* Job market - Dulles Technology Corridor, government contracting, etc.
+* Proximity to DC for wonderful eats, museums, etc. Good if you have family visiting.
+* If you fancy rural surroundings for a weekend break, it's 30 minutes - 1 hour away.
+
+**Cons**
+
+* Maryland drivers.
+* High cost of living. It becomes less expensive as you travel further west of DC.
+* Traffic congestion. Roads have not caught up to the population influx. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-18 05:13:27 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The stench is probably something unique. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-18 05:06:15 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This car was surrounded by lunch hangouts - to think the driver might work there. Guuuuulp
+
+The backseats were full of trash as well. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> The messiest car I've ever seen, found in Chantilly. </TITLE>
+<DATE> 2017-02-18 05:05:02 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-16 23:13:24 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> IAM should support YAML syntax. Having JSON structures in YAML CloudFormation scripts throws Atom/Sublime parsing off. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-16 04:16:38 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Betcha Klinsky's one of the customers. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-16 04:09:20 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Frank shot a child, and Dee returned stolen goods. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-13 21:33:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> If you review [this documentation](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/parameters-section-structure.html) (see "AWS-Specific Parameter Types"), "AWS::SQS::Queue" is not a supported type. In short, you cannot natively return a list of SQS queues, from which the user selects one.
+
+Does anyone know whether you could leverage [Lambda-backed custom resources](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/template-custom-resources-lambda.html) to generate a list of SQS queues, that could be passed into the 'AllowedValues' attribute? My gut says it's not possible at this stage (pre-stack creation), but someone correct me if I'm mistaken. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Dave Chappelle plays Thelonius Monk's Round Midnight. </TITLE>
+<DATE> 2017-02-12 22:03:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-12 18:12:58 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Dear AWS,
+
+Please keep the CloudFormation designer, so I can continue reaping karma from comments like these:
+
+ Nope. Start creating your templates in YAML format, and never look back.
+
+Sincerely,
+/u/subject4503  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-12 03:36:29 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Nope. Start creating your templates in YAML format, and never look back. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Big Brother on Broadway: '1984' headed to the stage </TITLE>
+<DATE> 2017-02-11 05:51:27 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-08 05:19:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Tentative research seems to indicate [Edgar Guest](https://en.wikipedia.org/wiki/Edgar_Guest). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> [Image] A Poem that remained on my grandfather's desk for 50 years. </TITLE>
+<DATE> 2017-02-08 04:38:27 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> IAM policy to allow changes only through CloudFormation? </TITLE>
+<DATE> 2017-02-07 21:29:54 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Is such a thing possible? Pushing "infrastructure as code" practices hard. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-06 08:43:48 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> It would need to be a tightly controlled environment. Burning nitrate produces toxic fumes. Nitrate film is also designated as hazmat -  you can imagine the challenges posed in disposing of, or even transporting it. It's a real pain. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-06 06:08:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I do not envy you. But if you locate anything rare, the Library of Congress will probably take it. 
+
+Unless you're working there...well, that's another matter. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-06 03:41:47 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah, no kidding. It sounds like a jet engine around [4:37](https://www.youtube.com/watch?v=gEz_a-Akufk feature=youtu.be t=4m37s). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-05 23:28:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> If anyone's curious why, there are two reasons. Silent films were considered useless after the advent of "talkies." Before home video, there was no commercial market for it.
+
+The film stock (nitrocellulose) was also extremely combustible, and many organizations disposed of their film holdings for safety reasons. Remember that theater scene in Inglorious Basterds? That's a nitrate fire. [Here's a real example](https://www.youtube.com/watch?v=gEz_a-Akufk).
+
+It's extremely dangerous - it literally becomes a bonfire that cannot be extinguished by normal methods. Similarly, [MGM had a nitrate fire in 1967](https://en.wikipedia.org/wiki/1967_MGM_vault_fire) that destroyed a large number of their silent holdings.
+
+OK, done geeking out now. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> TIL an estimated 90% of silent films are completely lost. </TITLE>
+<DATE> 2017-02-05 22:57:08 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-05 21:54:45 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I've received a handful of AWS certifications, and [A Cloud Guru](https://acloud.guru/) is a great resource as well. /r/aws is a good (and active!) resource if you need any guidance. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-05 19:20:03 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'd be interested in learning it. Haven't heard of DataQuest before - what are your first impressions? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-31 21:37:40 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  **What happens if I keep sending after Ive used up my quota?**
+
+ If you have exceeded your quota, any additional attempts to send will result in an error.
+
+[Documentation link](https://aws.amazon.com/blogs/ses/all-about-ses-daily-quota/) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> New to Azure - how to fail-over a single VM to another fault domain? </TITLE>
+<DATE> 2017-01-31 20:34:41 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm well-versed in Amazon Web Services (AWS), but stretching my horizons to include Microsoft Azure. I'm working to apply the same functional practices in Azure - idempotent VMs, placed in an availability set, for example.
+
+There are many applications that do not natively support high availability, like Ansible or Jenkins. How would we automatically failover these VMs to different fault domains? To fake high availability in AWS, we would:
+
+1. Provision instance into auto-scaling group, with a minimum and maximum instance quantity of 1. Although only one instance will be provisioned, specify however many AZs you want.
+
+2. The instance storage volume is regularly snapshotted.
+
+3. Assume the instance is currently provisioned into us-east-1a. The instance is terminated and gets re-provisioned.
+
+4. The ASG re-provisions the VM into us-east-1b. A script (Lambda function, or a script internal to the VM) re-provisions the storage volume from the latest snapshot, and attaches it to the VM.
+
+Is something like this possible in Azure?
+
+**Edit**: Would VM scale sets and Azure Files be the preferred method? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-31 05:04:33 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Trump is deferring to Bannon, not Yates. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> TIL the shortest Presidential term was 30 days, 12 hours, and 30 minutes. </TITLE>
+<DATE> 2017-01-31 04:37:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-31 03:55:22 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Trump supporters, I ask this in all sincerity. Who do you think you voted for? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-30 22:07:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Submit a support ticket, and ask whether AWS can do it retroactively. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-28 19:00:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Here](https://www.youtube.com/watch?v=WxxJpAYhzpg) is a longer video (+7 minutes) on the restoration than what is featured in the article. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-27 20:54:51 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Python's Boto3 all the way. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-24 16:55:13 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Easier to read, and ability to comment. If you use Ansible playbooks, no need to adopt a different syntax - it uses YAML too. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-23 19:18:20 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Partially. YAML also allows comments. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Anyone know what happened to Lee Road Deli in Chantilly? </TITLE>
+<DATE> 2017-01-23 17:37:15 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Lee Road Deli is apparently under new management, and the quality has gone seriously downhill. My beloved steak and cheese is meh quality now.
+
+Anyone know what happened? The management switcharoo seems to be completely out of the blue. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-21 05:53:53 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> MGM National Harbor, just east of Alexandria. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-12 01:15:43 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Charcoal Chicken (chicken karahi!) is wonderful, but I'm unfamiliar with the Thai place. Care to elaborate?
+
+**Edit**: [Sila Thai Cuisine](https://www.yelp.com/biz/sila-thai-cuisine-chantilly) for anyone wondering. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-11 03:58:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I say this in all sincerity. Thanks, Obama. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-04 19:51:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Perhaps I'm missing something, but why not orchestrate this with a Git hook? We also experienced this feature gap, and did exactly this. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Any news about a 2017 Serverless conference? </TITLE>
+<DATE> 2017-01-02 20:54:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> My company has expressed an interest in me attending ServerlessConf 2017 (yay!), but [the website](http://serverlessconf.io/) doesn't show any upcoming events. Have folks who attended last year received any news about anything upcoming? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-12-30 01:17:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Hypothetically, that would work. However, [the cost](http://calculator.s3.amazonaws.com/index.html#r=IAD s=ImportExport key=calc-6D58FEAF-C3A0-4347-9BD5-34C4A12DA856) ($104.90) might encourage you to upload it yourself. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-12-29 21:55:57 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Not a problem - we all started somewhere! Honestly, /u/AWSLife explained it better than I would. But you are correct, the slave backup is executed in parallel to the master I/O. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-12-29 21:23:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> A multi-AZ RDS setup involves two databases - a master, and standby slave. In this multi-AZ setup, the snapshot is of the slave instance - which is momentarily frozen when the command is initiated. EBS volumes do not have a native master/slave capability. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-12-17 20:11:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Turn your damn phone sideways. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-12-09 20:04:53 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Amazon has deprecated it in favor of DynamoDB. The [last update to the service](https://aws.amazon.com/releasenotes/Amazon-SimpleDB) was in 2011. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-12-05 03:42:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Awww, I wanted Carl to belt out, "Lucille - you don't do your Daddy's will!" </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-11-29 05:02:56 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> "You fight like a Dairy Farmer!" </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-11-29 03:52:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Tagging myself in this. I'm local to the Fairfax area, and would be interested as well. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-11-29 03:23:00 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The pirates in The Secret of Monkey Island lied? It's not composed of kerosene, propylene glycol, artificial sweeteners, sulfuric acid, rum, acetone, battery acid, red dye, scumm, axle grease, and/or pepperoni?
+
+[Context](http://monkeyisland.wikia.com/wiki/Grog) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-11-08 14:23:19 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> For what it's worth, lines at the Fairfax County Government Center are long, but moving quickly. I was out in 30 - 45 minutes. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-11-07 03:51:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> What was depicted in the photograph? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-11-06 09:34:42 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> D'oh! My mistake - mixed up the manuscript and authorship dating. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-11-06 00:40:19 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm not religious, but the most readily available text would be The Lord's Prayer. [Here's a comparison](http://www.ruf.rice.edu/~kemmer/Words04/history/paternoster.html). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-11-05 16:08:04 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Others have reported both are more factually correct than CloudAcademy, but I've noticed ACG/LA cover the exam subject areas in a better depth. LinuxAcademy is a subscription-based model, whereas ACloudGuru is a one-time purchase. The CloudGuru creators update their content at no added cost, and for that reason, I prefer them. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-11-05 15:48:11 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Similarly, [here's](https://www.youtube.com/watch?v=PzmmPRG4smU feature=youtu.be t=25s) what English sounded like in the tenth/eleventh century, before the Norman conquest. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-11-04 19:31:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> You'll find dozens of posts about certification on /r/aws.
+
+I would suggest [ACloudGuru](https://acloud.guru/) or [LinuxAcademy](https://linuxacademy.com/amazon-web-services/courses) over CloudAcademy. Although it was almost a couple years ago, I received all three associate-level certifications in 60 days. However, I had experience managing a private cloud (not Amazon) beforehand. Regardless, you can pass the associate exams with minimal hands-on experience.
+
+The Professional level exams will require several months of study, and a good amount of experience. You cannot cram concepts, and hope to pass. I studied 60 - 90 days for DevOps Professional, and passed, and am currently studying for Solutions Architect Professional. A passing grade is approximately 65%, but fluctuates on a curve. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-11-01 19:36:43 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Purchase the course](https://acloud.guru/learn/aws-certified-solutions-architect-associate) from ACloudGuru, and you're set. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-11-01 03:35:29 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I wondered this as well, and researched it. The answer lies in a contemporary newspaper article:
+
+ It is understood, however, that Saturday he will receive $250,000 and that further installments of the remaining $750,000 will be turned over on certain designated birthdays. ([source](http://archives.chicagotribune.com/1935/10/25/page/1/article/jackie-coogan-21-tomorrow-gets-fortune))
+
+According to the Wiki, Coogan's father managed the funds conservatively, but died in 1935. Coogan's mother married their financial advisor, and both squandered the remaining fortune in several years. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-10-24 03:28:00 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> "Maggie, I'll find you." </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-10-21 21:04:25 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Subscribe to the RSS feed, or orchestrate it via Lambda. If you want to orchestrate it via Lambda - execute an HTTP GET on [this endpoint](https://status.aws.amazon.com/data.json), and search the "current" attribute. If there is an unresolved issue, send an alert via SNS. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-10-12 19:27:53 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thank you! Expect a gilding when I return home. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-10-10 02:24:53 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Appreciate the response. If you don't mind my asking, what presents the difficulty? Is it the vocabulary, 19th century linguistics, or something else entirely? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Up for a challenge? Translate my ancestor's biography (two pages). </TITLE>
+<DATE> 2016-10-09 04:28:37 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I am researching my Welsh heritage, and discovered a biography of my fourth great-grandfather, Philip Bevan. Would someone mind translating it? A disclaimer - it was written in 1837, so I imagine there's some arcane language in use.
+
+I've asked /r/translator; there are few Welsh speakers, and I haven't received any replies. The professional translation services also gave me a prohibitively expensive quote (165.44). /r/wales suggested I post here.
+
+[Here's the article](https://books.google.com/books?id=M8oGAAAAYAAJ pg=PA143) in question.
+
+I've also transcribed it below. My knowledge of the Welsh language and its grammar is nil, so please excuse any typos. I realize the article is lengthy - perhaps people willing to translate it could divide it amongst themselves.
+
+ Gall fod bywgraffiadau o gyfeillion ymadawedig yn llesiol i amryw ynt eto ar ol, er dwyn i'w cof y rhagoriaethau a feddiannai y cyfryw wrthrychau. Wrth hyn, pell ydym o feddwl fod y personau ymadawedig, tra yn y byd, yn ddifai a pherffaith-gwbl. Y mae dwyfol ddatguddiad, profaid personol, a theimladau isel ac ofnog y cyfryw saint yn ein dysgu yn wahanol. Aml y clywyd llawer duwiol-ddyn, sydd heddyw o ran ei enaid yn y gwawl bythol, yn rhedeg o gylch gorsedd ei Brynwr bendigedigaidd, gan dynu heb flino ar dannau annhreuliedig y delyn aur, mewn moliant i'r Gwaredydd, yn achwyn ar daith eu pererindod, ar galon lygredig, a beiau fwy na rhif. - "Ys truan o ddyn wyf fi, pwy a'm gwared oddiwrth gorff y farwolaeth hon." Eto, pan gofilm eu rhinweddau fel dynion a chrefyddwyr, gellir cymhell eu canlynolion i'w hefelychu mewen daioni, gan ddefnyddio iaith yr apostol, "Ffydd y rhai dilynwch, gan ystyried diwedd eu hymarweddiad hwynt."
+
+ Gwrthrych y cofiant hwn a anwyd yn Llanbedr, gerllaw Crughywel, yn y flwyddyn 1785. Ei riaint oedd P. a M. Bevan; nid oedd ei rhieni yn crefydda; ond yn eithaf croes i'r Ymneillduwyr; a phan unodd ein brawd a phbl yr Arglwydd, cafodd lawer o wrthwynebiad oddiwrth ei berthynasau agosaf; yr oedd yn destun bygythion, ac yn nod i saethau o'r fath lymaf; ond er fod ei dad a'i fam yn gyffrous eu teimladau yn erbyn Philip, eto yr oedd yn gallu sugno diddanwch o eiriau melusion y Salmydd, "Pan yw fy nhad a mam yn fy nghwrthod, yr Arglwydd a'm derbyn." Felly gadawodd dy ei dad yn ieuange, a thaflodd ei hun i law rhagluniaeth fwyn y nef, gan benderfynu bod yn foddlon i'w ran, pa un bynag ai tywyll ynte goleu - poeth neu gymmedrol; gallwn ddychymmygu canfod ei wen serchoglawn, a'i gamrau ieuengaidd yn croesi trothwy ty ei dad, gan gychwyn fel un o blant Christiana o ddinas dystryw tua'r Ganaan nefol, yn yr un penderfyniad, ag yr anerchodd y gwr gynt Israel gyfammodol, "Awn a meddiannwn y wlad."
+
+ Pan o gylch 17 oed, bedyddiwyd er af broffes o'i ffydd yn Mab Duw, yn Llanwenarth; a derbyniwyd ef yn aelod o'r eglwys uchod; ac nid oedd neb a'i hadwaenai yn ammeu ei argyhoeddiad. Yr oedd ganddo rhwng 5 a 6 milltir i ddyfod i'r cyfarfodydd, pa un bynag ai ai Langynydr (yr hon oedd ganghen y pryd hyny o Lanwenarth) ynte i Lanwenarth ei hun yr elai; eto yr oedd ei sel ef gymmaint a'i gariad at lesu a'i bobl mor wresog, fel y teithiai yn llawen braidd i bob ewrdd, gan ddiolch i'r Arglwydd am droi ei galon at ei achos erioed. Clywais ef droion yn darlunio ei gychwyniad i'r maes, grym ei sel, y pleser a deimlai, ynghyd ag anhawsderau a pheryglon y daith. Fel dyn ieuange, yr oedd yn agored i lawer o bethau, y rhai o ran eu golygfa atgas a'i dyehrynai; a chlywed eu bod wedi cwympo eraill, gan dori eu hesgyrn a'u gadael yn archolledig ar y maes, a berai iddo dori allan mewn gweddi daer ar yr Arglwydd, am ei gynnal yn ddiwarth i'r achos hyd y bedd. Ac yn ei fabandod crefyddol yr oedd pwys y gorchymmyn ysgrythyrol hwnw yn gwasgu yn ddwys ar ei feddwl, "Chwantau ieuengctyd ffo oddiwrthynt." Gwynfyd na byddai crefyddwyr ieuainge yn gyffredin yn dal mwy o sylw ar y peth hwn; gan ymgadw oddiwrth falcher, coeg-ddigrifwch, a chydymffurfiad a'r byd yn eu hagwedd a'u hysbryd. Fy nghydfforddolion tua'r bythol fyd, goddefwch air y cynghor, y mae eich ymddygiad yn ddigon i dori calon y gweinidog, i nychu eich ysbryd chwithau, i ddifa awch annogaethau yr henuriad, ac i ddwyn crefydd yn wrthrych dirmyg annuwiolion y wlad. Diwygiwch.
+
+ Bellach ni a'ch gadawn i fyfyriaeth a sylldremiad ar eich gyrfa, ac a afaelwn yn mhrif bwynt ein hymofyniad. Ymhen o gylch 7 mlynedd wedi ei fedyddio, pan oedd tua 24 oed, priododd a Rachel Lewis, merch Mr. Joshua Lewis, o'r Gofeilon; a gellir dywedyd iddo gael cydmhares o ymarweddiad anrhydeddus, o duedd ddymunol, ac o ysbryd efengyliadd. Gwedi priodi buont fyw yn nghymmydogaeth y fenni a Llanwenarth, am o gylch dwy flynedd a hanner, yna y symudasant i Blaenafon, lle y cafodd ein hanwyl frawd y swydd o oruchwyliwr dros un o'r tyddynau perthynol i feistriaid y gwaith glo a haiarn yn y lle hwnw; yr hon swydd a gyflawnodd gyda gonestrwydd a ffyddlondeb, fel yr oedd yn uchel o ran ei gymmeriad yn y wlad lle y trigiannai, ac felly nid oedd hawl gyfreithlon gan neb i roi dim yn ei erbyn; ond er mor ddychlynaidd oedd ei gerddediad, ni ddiangodd heb gwrdd a gelynion y rhai a amcanent ei niweidie.
+
+ Yn ngwyneb yr holl amgylchiadau a'r trafferthion cyssylltiedig wrth swydd, eto yr oedd yn ddiflin gyda chrefydd, a phan ymgorffolodd Horeb, Blaenafon, cafodd, lythyr gollyngdod o'r fam eglwys, ac ymunodd a'r fam eglwys, ac ymunodd a'r frawdoliaeth yma, o'r hon y bu yn aelod yd ddydd ei farwolaeth. Yr oedd yn un o'r gwrandawyr serchocaf o dan y weinidogaeth, yn neillduol pan y byddai trefn Duw yn codi yr annheilwng trwy ras, yn cael ei dadblygu; ar hyn y dagrau gleision a ddechreuent lifo dros ei ruddiau, ei deimlad a'i galon yn methu a dal heb fyned yn ddrylliau o flaen grym yr athrawiaeth. Arferid cynnal cyfarfod yn ei annedd-dy bob mis am yspaid tua dwy flynedd cyn ei farwolaeth, a mynych y galwai nos yr addoliad yn "hwyr y wledd arbenig." Hr oedd y darfodedigaeth wedi gafaelyd yn ei gyfansoddiad er ys amryw flyneddau cyn ei ymddattodiad, fel yr oedd yn eithaf analluog i ddilyn ei alwedigaeth naturiol, ond rhagluniaeth a ddarparodd yn ffyddlon drosto, fel yr oedd yn byw yn ddigon cysurus. Yr oedd y babell briddaidd yn dattod bob yn ychydig ac ychydig, yr hoelion yn ymryddhau, a'r cortynau oedd wedi eu clymu yn gywrain, yn dadrus ac yn ymollwng. Ond ychydig ddyddiau cyn ei drangcedigaeth, dechreuodd ei glefyd wisgo ymddangosiad ag oedd yn arwyddo ymddattodiad buan, o ran yr olwg arno i'r presennolion ag oedd yno. yr oedd yn lled ddiboen, ond fod yr andal yn fyr a gwan. O ran ei feddwl yr oedd yn hollow dawel. Gofynwyd iddo amryw bethau gan y cyfeillion y rhai a ymwelent ag ef, a rhoddodd dystiolaeth lled eglur fod ei draed ar y graig. Yehydig eyn marw clywyd ef yn ceisio acenuenw ei Geidwad gogoneddns, a dywedai yn groyw, "Crist, Crist," ddwy waith neu dair, ond ei wendid corfforol a'i hattaliai i orphen swnio y frawddeg yn dealladwy i neb gerllaw, yr oedd yn rhy bell yn yr afon i ni lawn amgyffred y per lewygfeydd a ymdorent ar ei enaid; ac am 7 ar gloch prydnawn dydd Llun, y 6fed o Chwefror, yn 52 mlwydd oed, rhedodd y rhan anfarwol i'r trigfanau heirddion fry; a gadawodd weddw alarus, a naw o blant yn myd y croesau i alaru ar ei ol. Ar y Mercher canlynol, ymgasglodd lliaws lawer ynghyd i dalu y gymmwynas olaf i'w ran farwol. Cludwyd ef gan y dyrfa drist i addoldy Horeb; ac wedi pregethu ac areithio ychydig wrth y bedd, daearwyd eorff ein hanwyl frawd, yn y gladdle berhynol i'r lle hwnw, lle yr erys hyd y boreu mawr, "Pryd y disgun yr Arglwydd o'r nef, gyda bloedd a llef yr arch-angel, ac udgorn Duw." Pan y dihuno cysgadurion gwlad y bedd wrth rym yr alwad dreiddiol hono.
+
+ Darpared yr Arglwydd dros y teulu amddifad a adawodd ar ei ol, ac addaser ninnau erbyn yr un amgylchiad cyfyng. Ffarwel fy mrawd am dro. Collais gyfaill calon - cyfaill wedi ei frofi genyf am rai blyneddau, ond wedi cadw ei enw fel cyfaill diledrith - yr hyn nas gwna llawer un y dyddiau hyn. Fel hyn y bu fyw a marw y gwas ffyddlon hwn i Iesu Grist.
+
+ Yr eiddoch,
+John Jones </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-10-07 19:21:45 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> You have an auto-scaling group (ASG) provisioned, and maybe an Elastic Load Balancer (ELB) as well. To provide some context... An auto-scaling group defines a minimum number of instances to be "in service", which is why you're seeing your instance reappear. Your auto-scaling group requires that one instance be in service; when it is terminated, auto-scaling provisions another one.
+
+Anyway, if you want to terminate it, how was the infrastructure initially provisioned?
+
+**If through CloudFormation**
+
+Access the CloudFormation service, and delete your stack.
+
+**If through Elastic Beanstalk**
+
+Access the Elastic Beanstalk service, and delete your application.
+
+**If manually**
+
+Delete in the following order: elastic load balancer, auto-scaling group, instance. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-10-07 02:59:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> My brother's family live at the outskirts of Jacksonville, in an evacuation area, and plan to ride it out. I'm concerned... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-10-03 20:49:58 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Anyone know whether it renews with the same identifier (e.g. AWS-ADEV-123)?  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-10-03 01:39:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Didn't bother attending, but haven't noticed them in the past. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-10-02 03:45:04 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> When did that happen?! Glad I wasn't there. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-09-15 02:18:13 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I can dream, and hope for Mr. Bean. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-09-10 04:37:35 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Sorry to threadcrap, but does anyone have similar suggestions for the Fairfax area? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-09-08 16:13:57 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> If you don't mind specifying a bash script in your YAML file, you can achieve this behavior with the unzip command. This is untested, but something along these lines might work:
+
+    unzip payload.zip -x "media/*" -d /var/www/myApp
+
+That example assumes media is a top-level directory in your .ZIP archive. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-09-08 02:42:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Perhaps I'm overlooking something, but why not add the media directory to your .gitignore file? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Gyms local to Fairfax with an ergometer and pool? </TITLE>
+<DATE> 2016-09-06 17:47:54 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Do any quality gyms near Fairfax have an ergometer and pool? I'm trying to attend a gym more regularly, to improve my speed on the water. The local Gold's doesn't have one, so I'm open to suggestions!
+
+For what it's worth, I live near Fairfax Corner, if anyone has suggestions pertaining to that area. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-08-23 21:25:58 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> * Continuous delivery. Lambda updates our CloudFormation stacks when someone updates the respective branches in Git.
+
+* EC2 snapshot creation and deletion.
+
+* Deleting AMI snapshots when the AMI is deregistered.
+
+* Key rotation. Lambda will contact users when access keys are  90 days old. If a developer does not rotate within five business days, Lambda will delete the keys and consequentially force the developer to recreate them. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> What score should I receive on the practice exam, to realistically pass SA Professional? </TITLE>
+<DATE> 2016-08-09 15:53:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm working to receive 5/5 certifications, SA Professional being the last hurdle. I watched the CloudGuru course, and scored 45% on the practice exam. What score should I receive, to have a realistic hope of passing the certification?
+
+For example, I scored 60% on the DevOps Professional practice exam, but passed the certification with 78%. I believe I have a decent grasp on [study areas that Adrian recommends](http://cantrill.io/certification/aws/2015/10/04/passing-the-aws-solutions-architect-professional-exam.html) - is that sufficient to pass? Honestly, I think SA will be more challenging than DevOps... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Was the American Revolutionary War considered a Civil War in Britain? </TITLE>
+<DATE> 2016-07-30 00:18:10 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Honestly a random thought. If Britians considered it a Civil War, when did it enter nomenclature as a revolutionary one? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-07-29 22:04:09 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Nope. Only Reagan was divorced, 32 years before the Presidency. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-07-28 07:04:35 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Are you asking how to send messages from service@example.com, after you've verified the example.com with SES? If so, there's no need to verify sender ("from") addresses. If the domain is verified, and the recipients have verified their email addresses, you're good to go. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-07-25 22:04:51 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I would recommend Solutions Architect  Developer  SysOps Administrator. The developer exam has a significant amount of overlap with Solutions Architect. You don't need to be intimately familiar with the AWS API to pass the Developer exam, but know DynamoDB. It may sound demanding, but take Developer less than a month after passing Architect. It's not nearly as challenging as people think. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-07-24 16:22:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I only searched his name, including his birth date and father's name in the query. Ancestry is constantly adding new content. It's possible that those resources weren't available when you initially searched.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-07-24 07:59:28 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The electrocution story is correct. Here's his [death certificate](http://search.ancestry.com/cgi-bin/sse.dll?_phsrc=LjI153 _phstart=successSource usePUBJs=true gss=angs-g new=1 rank=1 msT=1 gsfn=Lawrence%20L gsfn_x=0 gsln=Morgan gsln_x=0 MSAV=1 msbdy=1927 msbpn__ftp=Wilcox%20County,%20Alabama,%20USA msbpn=3151 msbpn_PInfo=7-%7C0%7C1652393%7C0%7C2%7C0%7C3%7C0%7C3151%7C0%7C0%7C0%7C msfng=Charles msfns=Morgan msmng=Lomie msmns=Morgan cp=0 catbucket=rstp uidh=as8 pcat=ROOT_CATEGORY h=881622 db=IndianaVitalsDeaths indiv=1 ml_rpos=3) and [grave](http://www.findagrave.com/cgi-bin/fg.cgi?page=gr GSln=Morgan GSfn=Laurie GSbyrel=all GSdy=1963 GSdyrel=in GSob=n GRid=120506145 df=all ). Judging from the headstone, his widow may be alive. However, I cannot assist you there - posting information about living persons is prohibited here.
+
+**Edit**: I keep finding more. One of his children died in infancy ([death certificate](http://interactive.ancestry.com/5164/42410_2421406260_0711-01182?pid=605580145), [grave](http://www.findagrave.com/cgi-bin/fg.cgi?page=gr GSln=Morgan GSiman=1 GScid=44764 GRid=9172215 )). There are [several newspaper articles](https://www.newspapers.com/search/#query=%22Laurie+L.+Morgan%22 dr_year=1963-1963) describing the electrocution. [Here's](https://www.newspapers.com/image/140328090/?terms=%22Laurie%2BL.%2BMorgan%22) the most detailed one. Uncertain whether you know, but Robert [died in 2002](http://search.ancestry.com/cgi-bin/sse.dll?_phsrc=LjI175 _phstart=successSource usePUBJs=true gss=angs-g new=1 rank=1 msT=1 gsfn=Robert gsfn_x=0 gsln=Morgan gsln_x=0 MSAV=1 msbdy=1922 msfng=Charles%20D msfns=Morgan cp=0 catbucket=rstp uidh=as8 pcat=ROOT_CATEGORY h=45266417 db=Numident indiv=1 ml_rpos=1).
+
+If you don't have an active subscription to either site, inform me and I'll make it available on Imgur. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-07-10 17:28:02 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I became curious about what happened to Roswell. [Here's his obituary](https://www.washingtonpost.com/archive/local/1981/07/16/roswell-pinckney-supervisor-at-state-department-section/9b2f10bd-e699-4add-afef-7805f26b4c1d/). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-07-07 21:15:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> /r/aws is for interacting with the Amazon cloud platform (Amazon Web Services), not its eCommerce APIs. 
+
+Perhaps a support ticket to Amazon would answer your question. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-07-06 22:34:59 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> You need to open the appropriate rules on your security group.
+
+An EC2 instance will allow only traffic explicitly specified in the security group. For example, if you open ICMP access and not telnet, only ICMP access will be permitted. In your case, you need to edit your security group to allow inbound RDP and telnet traffic.
+
+Edit your security group inbound rules, and add the following rules:
+
+* Set Type to RDP, and set Source to My IP.
+* Set Type to Custom TCP Rule, Port Range to 23, and Source to My IP.
+
+You should then be allowed to telnet and RDP from your local workstation. I would recommend against opening any traffic to 0.0.0.0/0. You can modify existing security group rules to allow traffic only from your IP.
+
+You cannot SSH to a Windows instance, only RDP.
+
+Assuming you're running Windows, try opening Remote Desktop Protocol and manually entering the public DNS name or public IP. You'll be prompted for a username and password. Your username will be the local administrator (./Administrator).
+
+The password is stored within the keypair (.pem file) you created, and (hopefully!) downloaded. If you did not download it, re-provision your instance with a new keypair, and download it when it is provided. Keypairs (private key) are a one-time download.
+
+To retrieve the Windows password, select the instance in the EC2 Dashboard, and select Actions  Get Windows Password. Upload the private key you downloaded, and the unencrypted password will be displayed. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-06-27 04:40:13 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> What'd you use to prepare for SA Professional? CloudGuru? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-06-27 03:04:05 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Dorne mentioned in the pre-episode recap? Sigh And I was looking forward to tonight... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-06-27 01:10:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thanks! If you want a testimonial for your course, feel free to PM me. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Passed DevOps Professional! Relieved... </TITLE>
+<DATE> 2016-06-26 20:25:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I felt woefully unprepared walking into the testing center, but passed the DevOps certification with 78%. Yahoo! It probably would've been higher had I reviewed my answers, but after answering 80 questions, I just decided to Leeroy Jenkins it and click "Submit Exam."
+
+I set myself a goal of answering 10 questions every ten minutes, and completed with 75 minutes left.
+
+I honestly think it's easier than reported, and undoubtedly easier than the practice exam. Despite what the [ACloudGuru instructors](https://acloud.guru/learn/aws-certified-devops-engineer-professional) say, that course prepares you more than enough, and these blog posts ([1](http://cantrill.io/certification/aws/2015/10/29/passing-the-aws-devops-engineer-professional-exam.html), [2](http://ozaws.com/2015/10/30/aws-professional-devops-engineer-certification-tips/)) are spot on. Not to sound like an advertisement; just giving credit where it's due. Thanks, Adrian (/u/acantril) and Nick (/u/xelfer)!
+
+Another thanks to /u/imnotintofurries for patching holes in my knowledge, and providing exam feedback.
+
+Onto Solutions Architect - Professional! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-06-19 20:29:11 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I was 14, and living in Gaithersburg.
+
+Several shootings were in Montgomery County. County schools closed at least once, and parents were hesitant to allow their children outside. People were hesitant to exit their cars at gas stations, and rushed back in when possible.
+
+I was visiting California when he was captured, and was surprised it wasn't front page news. During the trial, USA controversially aired a TV movie (23 Days of Fear) dramatizing the shootings - it was **awful**.
+
+After I graduated college, I lived across the street from where one shooting occurred. Small world. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> "Medicinal cigarettes" - found amongst my grandfather's medical supplies. </TITLE>
+<DATE> 2016-06-12 00:03:45 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Cooking classes for 20-somethings? </TITLE>
+<DATE> 2016-06-11 16:29:49 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Any recommended cooking classes for 20-somethings in the area?
+
+I'm local to Fairfax, but don't mind traveling to Arlington. I can cook basic staples, but would like to find something that familiarizes me with more intermediate techniques. I'm open to suggestions! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Recommended crew (rowing) clubs in the area? </TITLE>
+<DATE> 2016-06-11 03:51:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm looking to get back to the water, and join a rowing (crew) club. Anyone have any recommendations for the DC or NoVA area? I'm in my 20s, and would like to find a group with a similar age demographic.
+
+I discovered the [Capital Rowing Club](https://www.capitalrowing.org/crcwp/) and [DC Strokes](http://www.dcstrokes.org), which seem promising. Has anyone joined these, and have good things to report? I'm open to any additional suggestions! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-06-08 21:18:24 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I haven't tried it, but s3fs-fuse ([GitHub](https://github.com/s3fs-fuse/s3fs-fuse)) might be a starting point. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Anyone attending ServerlessConf in NY? </TITLE>
+<DATE> 2016-05-27 18:53:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> My company *almost* approved my plans to attend Serverless, but fell through. I understand the lectures will be posted online later, but how's the conference itself? Is it worth the price of admission, or better to catch up on YouTube?
+
+On a related note, it's interesting how the recent AWS services ([Flourish](http://thenewstack.io/amazon-debuts-flourish-runtime-application-model-serverless-computing/), for example) are trending more toward an application development platform (backend-as-a-service) than platform-as-a-service. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Study buddy for DevOps Professional certification? </TITLE>
+<DATE> 2016-05-25 20:53:18 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Is there anyone here who is actively studying for, or passed the DevOps Professional certification? I completed the [Guru course](https://acloud.guru/learn/aws-certified-devops-engineer-professional), purchased a practice exam, and failed miserably. Anyone willing to serve as a study buddy?
+
+I passed all associate certifications on my first attempt; I'm not new to AWS or the question format. I screen-captured the questions and my answers, and in reviewing them, am uncertain where I went horribly wrong.
+
+Is the practice exam significantly harder than the certification? For what it's worth, I scored approximately 80% on the Guru quizzes, and on CloudAcademy's study session... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-05-25 15:32:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I graduated with an Information Systems degree (2012) as well, and work for Accenture. To answer your questions:
+
+1. No. Coding ability is not required for any of the certification exams, including Developer Associate or DevOps. At most, the Developer exam will require you to interpret JSON or know what basic API calls (create-snapshot) do.
+
+2. I'd advise signing up at [A Cloud Guru](http://acloud.guru), and working your way through the following courses. Decide how far you want to pursue certification - passing the Professional exams requires a significant effort. All certifications last for two years.
+
+* Solutions Architect - Associate
+* Developer - Associate
+* SysOps Administrator - Associate
+* Solutions Architect - Professional (requires Solutions Architect - Associate)
+* DevOps Engineer - Professional (requires Developer or SysOps Administrator - Associate)
+
+3. Supplement the Guru courses with hands-on experience in AWS' free tier.
+
+4. Answered above. The associate exams can be passed with minimal hands-on experience.
+
+Judging from your career goals, perhaps you'd want to receive the Solutions Architect - Associate certification as an undergraduate, and utilize it as a springboard for a cloud-related internship. Not required by any means, but I think it would stand out in a candidate pool. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-05-17 18:07:09 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Join us at /r/VAGuns! [We're already thinking](https://www.reddit.com/r/VAGuns/comments/4jds7i/next_meetup_idea_appleseed/) about the next meetup. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-05-17 02:10:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> If you don't mind driving a decent distance, The Cove in Gore isn't bad.
+
+/r/VAGuns had a meetup there a couple weeks ago ([album](http://imgur.com/a/7WQvq)). The range is located atop a gravel-paved hill and depending your car, you may need to hike it. I almost ascended it in a Mazda 3, but walked the last mile. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-05-16 00:27:14 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Here are a couple](https://imgur.com/a/hbsrT). Apologies for the potato quality. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-05-15 23:56:09 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The revolver was manufactured circa 1910, so I suspect it's intended for use with smokeless powder. I believe the older variants (1st - 4th models) required black powder. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Nova gunsmith recommendations? Need someone to inspect an early 1900s top-break revolver. </TITLE>
+<DATE> 2016-05-15 22:23:56 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Buried in storage, I discovered my great-grandfather's Smith   Wesson top-break revolver (.38 Double Action 5th Model). It probably hasn't been shot or cleaned in at least 25 years, but appears OK externally. I'd like to fire a couple rounds, but want to verify its integrity first.
+
+Any recommendations for local gunsmiths who can inspect the internals, and verify everything's OK? I'm located in Fairfax, near the NRA range. I checked the cylinder play, and ran a couple snapcaps through it. Everything seemed fine, but I'd prefer a more thorough checkup (cylinder timing, etc.). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> TIL a Titanic survivor also survived the Brittanic sinking and the Olympic collision. </TITLE>
+<DATE> 2016-05-14 17:38:18 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-05-07 03:17:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm a late joiner, but I'll be in attendance with a CZ 75B and vz. 58. If I discovered this subreddit earlier, I'd have brought my World War II era firearms... Anyway, I'll be arriving in a gray Mazda sedan. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-05-04 22:10:27 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Snapshot the existing volume, and provision a new volume from that snapshot. Attach the new volume to a new EC2 instance, and check whether you can access your data. I haven't tried this with a degraded instance, so I cannot promise anything - but it's worth trying. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-05-04 16:08:50 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> SSM is effectively the API equivalent of EC2's Run Command functionality. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-04-25 04:50:35 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Mind sharing that golf meetup? I've been trying to get into it myself. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-04-07 23:39:02 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yes. See [this Stack Overflow post](http://stackoverflow.com/questions/31714788/can-an-aws-lambda-function-call-another) for additional information. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-04-04 21:22:58 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I've done something similar, programmatically retrieving the invoice and ingesting it into Logstash. My script periodically checked the last modified date, and re-downloaded it if changes were made. What do you mean by noise?
+
+Do you mean noise within the file, like column headings and invoice totals? In my ingest process, I ignored the CSV headings and any column not containing "LineItem" in the RecordType column. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Best practices for reducing XFS volumes? </TITLE>
+<DATE> 2016-04-02 03:21:03 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm attempting to downsize significantly over-provisioned EBS volumes on AWS, based partially on instructions [here](http://blog.endpoint.com/2015/01/shrink-xfs-partition-almost-possible.html). In my example, I'm resizing root device volumes utilized for custom AMIs.
+
+I've tested these commands on an isolated  t2.micro instance; it functions OK. However, am I neglecting any best practices? I've included my process below, and would appreciate any feedback if I'm unknowingly walking off a cliff.
+
+`/dev/sda` (xvda) - Root device volume
+
+`/dev/sdf` (xvdf) - Larger volume, containing data to be migrated to...
+
+`/dev/sdg` (xvdg) - Small volume
+
+1. Executed `cgdisk /dev/xvdf`, and inspected the partition configuration. I recreated the BIOS partition on `/dev/xvdg` exactly, and downsized the Windows partition.
+
+2. Because the BIOS boot partition was not modified, I copied the files from `/dev/xvdf1` to `/dev/xvdg1` with:
+
+    `ddrescue --force /dev/xvdf1 /dev/xvdg1`
+
+3. The aforementioned blog suggested a `ddrescue` command to migrate the existing MBR. I was hesitant to do this, because I downsized a partition. I executed `grub2-install` instead, and received the following output:
+
+ [root@ip sbin]$ grub2-install /dev/xvdg
+
+ Installing for i386-pc platform.
+
+ Installation finished. No error reported.
+
+Admittedly, I am no sysadmin. Does executing `grub2-install` as root (not chroot) cause any problems? Why is grub installing the i386 platform on an x86_64 architecture? I proceeded to:
+
+4. Format the "data" partition with `mkfs -t xfs /dev/xvdg2`
+
+5. Mounted the `/dev/xvdf2` and `/dev/xvdg2` devices in separate directories. Migrate and restore data with:
+
+    `xfsdump -J - /mnt/source | xfsrestore -J - /mnt/destination`
+
+7. Unmount all volumes, and change the UUID of `/dev/xvdg2` to match `/dev/xvdf2` with `xfs_admin`. This was in order to match `/etc/fstab`, and the grub configuration in `/dev/xvdg2/boot`.
+
+8. Shutdown EC2 instance, detach all volumes, and re-attach smaller instance as root device volume.   </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Anyone shrunk an XFS-formatted EBS volume? </TITLE>
+<DATE> 2016-03-30 21:42:35 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm re-architecting an environment, and am attempting to shrink over-provisioned volumes utilized for AMIs. These blog posts ([1](http://cloudacademy.com/blog/amazon-ebs-shink-volume/), [2](https://matt.berther.io/2015/02/03/how-to-resize-aws-ec2-ebs-volumes/)) explain the process for ext filesystems (not applicable), and [this](http://blog.endpoint.com/2015/01/shrink-xfs-partition-almost-possible.html) effectively states it's impossible.
+
+You cannot shrink the filesystem when creating an AMI; Amazon will default to the volume size. Do I have any recourse here? Unfortunately, the over-provisioned volume contains a hardened RHEL configuration, and requires significant time to reproduce. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-03-30 18:04:16 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> No published number, but the rumor mill states  1,000.
+
+At a minimum, the following people have 5/5, and I'm working toward the same.
+
+/u/acantril
+
+/u/ckilborn
+
+/u/jcadarsh
+
+/u/loco_ped
+
+/u/whiffyfuzzball
+
+/u/xelfer </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> The last sitting President to visit Cuba was Calvin Coolidge in 1928. What was the purpose of his visit? </TITLE>
+<DATE> 2016-03-20 23:04:18 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Today, sitting President Barack Obama is visiting Cuba. The last person to do so was Calvin Coolidge in 1928. What was the purpose of Coolidge's visit, and did it leave any impact on US-Cuba relations? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-03-02 01:23:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Voted at the Fairfax County Government Center. No line at 3:30 pm. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-03-01 03:18:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Appreciate the correction. VMware [released a workaround](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US cmd=displayKC externalId=1018015), albeit an lengthy one. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-03-01 01:06:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> VM Import/Export should do the trick. [Here's the documentation](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ExportingEC2Instances.html). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> DevOps Professional - Sample exam answers? </TITLE>
+<DATE> 2016-02-23 03:32:09 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm starting to study for DevOps Professional, and answered the practice questions to gauge my readiness. Although the [Japanese solutions architect practice exam](http://media.amazonwebservices.com/jp/certification/AWS_certified_solutions_architect_professional_examsample0701_08_final.pdf) contains the answers, [DevOps does not](http://media.amazonwebservices.com/jp/certification/AWS_certified_DevOps_Engineer_Professional_SampleExam.pdf). Here's my attempt, but I wouldn't be surprised if I scored  50%.
+
+1. C
+2. D
+3. B
+4. A
+5. B
+6. B
+7. C
+8. B
+9. C
+10. C, D
+
+[Here's the practice exam.](https://d0.awsstatic.com/training-and-certification/docs/AWS_certified_DevOps_Engineer_Professional_SampleExam.pdf) Does anyone have any second opinions on these answers? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-02-21 03:01:35 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Why did George bother joining the campaign trail in South Carolina? Surely he knew that wouldn't revive Jeb's prospects. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> [German - English]: Auction notice written in Gothic script. </TITLE>
+<DATE> 2016-01-31 06:20:45 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [This auction notice](http://i.imgur.com/pOU0giY.png) involves my ancestors, but I've no clue what it states.
+
+Can someone translate? Apologies for the potato quality image. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Family of Henrietta Regina Antoinette Teufel (1847 in Bavaria - 1928 in New Jersey) </TITLE>
+<DATE> 2016-01-30 23:00:42 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> One ancestor whose background remains a mystery is my second great-grandmother, Henrietta Regina Antoinette Teufel. She was the daughter of Andrew Teufel and Sophie (allegedly) Wetzel, and despite being one of at least eleven children, immigrated to the United States alone at 22.
+
+[Here's](http://person.ancestry.com/tree/52022787/person/13289041711/facts) what information I have about her on Ancestry. I cannot find any contemporaneous mention of Andrew Teufel or his daughter Henrietta on Ancestry or FamilySearch. I discovered a [biographical sketch](https://books.google.com/books?id=H8c4AQAAMAAJ pg=PA284) that suggests she came from a prominent family, and aside from this excerpt, know nothing of her background:
+
+ Mr. Ahlborn married (second) in 1871, Henrietta Teufel, a native of Bavaria, who was the eleventh child of Andrew and Sophie Teufel, the former a Lutheran clergyman. Henrietta Teufel was educated in the family of Baron von Thungen, a fraternity brother of her father's, being especially instructed in foreign languages. It was as a teacher of French and German that she came to America: after her arrival in the United States she went west, where she taught in the high school at Marshall City,  Michigan, until her marriage. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-01-22 18:22:17 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> No, [the film is lost](https://en.wikipedia.org/wiki/Get-Rich-Quick_Wallingford_(1921_film). After sound was introduced, most studios destroyed their silent holdings in order to recover the film's silver content. Theaters couldn't retain prints, so it's unlikely that any copies survive in private collections. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Miles Davis - So What [Jazz] </TITLE>
+<DATE> 2016-01-07 01:26:56 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> How to efficiently query CloudWatch in Boto? </TITLE>
+<DATE> 2016-01-06 22:08:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> In order to retrieve all metrics for all EC2 instances, I find myself doing the following:
+
+    metricDict = []
+
+    instances = ec2.get_only_instances
+    metrics = cloudwatch.list_metrics(namespace='AWS/EC2')
+ 
+    for instance in instances:
+        for metric in metrics:
+            cw_response = cloudwatch.get_metric_statistics(
+                300,
+                start_time,
+                end_time,
+                metric,
+                'AWS/EC2',
+                'Average',
+                dimensions={'InstanceId': instance.id})
+ 
+        cw_response['metric_name'] = metric
+        cw_response['instance_id'] = instanceID
+ 
+        metricDict.append(cw_response)
+
+If you're iterating over hundreds of subaccounts, and sequentially querying every metric for every EC2 instance, the code above requires a considerable amount of time to complete. Granted, you could decrease runtime with multi-processing, but I'd prefer to address the issue at hand.
+
+I can't imagine that monitoring systems like Cloudcheckr or Zenoss query CloudWatch information in this manner. Is it possible to retrieve all metrics for all instances in one, or a smaller number of API calls? If this behavior is not available in Boto, is it available in any other SDK, or low-level API?
+
+I initially thought you could specify multiple instance IDs in the dimension parameter, then realized CloudWatch aggregates the metric across those instances - not what I was looking for. Surely I'm missing something and there's a more efficient way of doing this? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Anyone taken "Big Data on AWS" training? </TITLE>
+<DATE> 2016-01-05 19:11:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I received an opportunity to enroll in the [Big Data on AWS](https://aws.amazon.com/training/course-descriptions/bigdata/) training.
+
+Is it worth the time and the money? I'm AWS certified (associate level), and am working through [O'Reilly's definitive Hadoop guide](http://www.amazon.com/Hadoop-Definitive-Guide-Tom-White/dp/1491901632). 
+
+We have a couple people studying for the Solutions Architect associate exam, and are familiar with traditional data warehousing (Kimball methodologies), but not big data. What's the estimated difficulty of this course for people with that technical background? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-12-21 05:17:29 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Television networks routinely erased recorded shows to reuse the videotape. Unadjusted for inflation, a hour of videotape was $300.00/hour. The practice ([wiping](https://en.wikipedia.org/wiki/Wiping)) continued until the 1970s. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> How to determine what instances an IAM role is associated with? </TITLE>
+<DATE> 2015-12-18 21:28:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm helping a colleague prepare for the associate architect certification, and he asked an interesting question. How can we determine what instances an IAM role is associated with?
+
+I imagine you could iterate over infrastructure metadata and retrieve the role ARN, but is there a more straightforward method? I didn't notice any obvious API calls in Boto's IAM module, or anything in the management console. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-12-15 17:57:11 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Which exam? Associate-level solutions architect? I would suggest using [A Cloud Guru](https://acloud.guru/home) to restudy. Their materials prepared me to pass all the associate-level exams with minimal hands-on experience.
+
+**Edit**: Gold?! Thanks! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-12-14 04:04:27 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Qasim disappeared down the subway tunnels, with Carrie in pursuit after messaging Saul. Saul went to interrogate Allison and found her gone. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-12-14 04:01:52 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I think you mean Allison. Laura fumbling through a firefight...ha! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Best resources for an introduction to the Hadoop ecosystem? </TITLE>
+<DATE> 2015-12-12 23:03:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I have a working understanding of Kimball data modeling, and work with the MS BI stack and a SQL Server enterprise bus matrix at work. What introductory resources exist for big data? How quickly is the industry phasing out SQL Server and similar (for lack of a better word) Kimball-esque technologies for big data?
+
+I noticed the [UC San Diego](https://www.coursera.org/specializations/big-data) offering on Coursera, and [O'Reilly guide](http://www.amazon.com/Hadoop-Definitive-Guide-Tom-White/dp/1491901632) on Amazon. I'm leaning toward the latter, because I'd like to move at a faster pace, but would welcome more suggestions. I've also downloaded the Cloudera VM, but haven't done a technical deep dive just yet. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Russian President Boris Yeltsin meets Bill Clinton, 1994. </TITLE>
+<DATE> 2015-11-23 21:05:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> TIL MECC, who brought you Oregon Trail, released a game wherein you played a runaway slave. </TITLE>
+<DATE> 2015-10-31 00:52:57 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-10-29 01:10:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Here's](http://comfy.zone/) the best stream I've found, posted elsewhere in this thread. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-10-18 04:16:00 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> There's a strong possibility that your grandfather's appearance no longer exists. Videotape was expensive, and [constantly erased and reused](https://en.wikipedia.org/wiki/Wiping#Game_shows). Less than 10% of television from the 1950s and 60s exists today.
+
+You need to discover who controls the archives and licensing for To Tell the Truth. They can determine whether your grandfather's appearance still exists, and might provide a copy (with a burnt-in timecode) on request.
+
+I suspect [FremantleMedia](http://www.fremantlemedia.com/) may be the company in question. Fremantle licenses What's My Line?, also a Goodson-Todman production from that time period. [Here's contact information](http://www.fremantlemedia.com/production/Our_Production_Companies/FremantleMedia_North_America.aspx) for their North America office.
+
+The archival status of Goodson-Todman shows is hit-and-miss. Shows like What's My Line? have most episodes preserved as kinescopes, whereas something like Missing Links is almost completely gone.
+
+**Edit**: [This article](http://variety.com/2015/tv/news/fox-stations-to-launch-game-show-digital-channel-from-fremantlemedia-1201409379/) appears to verify that Fremantle is indeed the licenser.  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Boto 2.38.0 or Boto3? </TITLE>
+<DATE> 2015-09-22 00:29:58 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Curious to see what Python developers are using. I've used 2.38.0 with Python 2.7 for the past several months. How's the developer adoption for Boto3, and is it worth starting new projects with? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Something similar to a Merkur Futur, but more ergonomic? </TITLE>
+<DATE> 2015-09-16 02:29:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> My Merkur Futur configured at 1.5 - 2.0 provides a close shave with an Astra blade. But I can't stand its massive head, especially when shaving my upper lip; gave myself a bad cut several weeks back.
+
+I've shaved with a Merkur 34C and 180, and like its ergonomics far more, but it's not a close enough shave. Considering I have the Futur set low, would a Progress set high be similar?
+
+What else would provide a similar, but more ergonomic shave? I'm willing to go old school with eBay if needed. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Road bike trails in NoVA and surrounding area? </TITLE>
+<DATE> 2015-09-14 17:00:57 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> What are good road bike trails in NoVA and the surrounding area? I've already done W OD from Ashburn, and Mount Vernon. The C O towpath springs to mind, but that's probably better suited for hybrids. Does anyone have any other ideas? I'd prefer to not share the road with cars, and risk being someone or something's roadkill dinner. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Egyptian security forces mistake tourists for terrorists, killing 12 </TITLE>
+<DATE> 2015-09-14 04:50:35 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-09-09 06:39:18 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Nope, Aloe Blacc. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> TIL AOL Instant Messenger is still being developed. </TITLE>
+<DATE> 2015-08-17 00:31:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-08-10 21:34:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> If anyone is looking for Part 1 (like I was), [here it is](https://cloudacademy.com/amazon-web-services/courses/aws-solutions-architect-professional-level-certification-part-1-of-3/). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-06-13 22:58:48 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> You have a Smith   Wesson .38 Double Action 4th Model. No public S W resources break down serial numbers by production years. The firearm's serial number range is 322701 - 539000, and it was manufactured from 1898 - 1907.
+
+Your best bet will be to [contact Roy Jinks](https://www.smith-wesson.com/wcsstore/SmWesson/upload/other/LOA.pdf), who will provide a letter indicating when the gun was shipped, and to what storefront. My estimate as to your production year would be 1904.
+
+Keep it mind that it shoots .38 Smith   Wesson, not .38 Special. I suspect that it's intended for black powder loads, but I'm not certain; get a second opinion. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-06-03 22:10:15 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Launch time is when the instance was last restarted.
+
+With regard to volumes, attach_data.instance_id attribute returned what I am seeking. Thanks. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Boto - How to get EC2 instance provisioned date, and volumes attached to said instance? </TITLE>
+<DATE> 2015-06-03 21:46:53 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Does anyone know how to programmatically obtain an EC2 instance's provisioned date, and volumes attached to said instance?
+
+I ran __dict__ against an EC2 and EBS object, and although it lists a mount point (/dev/sda), it does not specify which volume. Additionally, I cannot locate an instance provisioned date. I ran __dict__ against an instance and reservation object; not there.
+
+Am I missing something? I suspect there's another step in the process that's required to get the information I'm seeking... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-05-18 15:32:47 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Any chance of Sarco's well-worn Colt M1911s returning in the near future? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-05-08 19:01:27 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Watched from Bles Park in Ashburn; not a bad show. But I was honestly expecting it to be a continuous formation, not a series of batches... I guess that would've created ATC problems. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-04-29 22:09:26 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> There's nothing in the immediate area. I haven't been there personally, but the recommendations of /r/guns are:
+
+* Clark Brothers - Warrenton, VA
+* The Cove - Gore, VA (I think there was a Reddit meetup here several months back.)
+
+If you end up going, let me know how they are. I might head down eventually... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-04-28 02:50:19 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> His name is Robert Valentine. Props to him. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> '08 Mazda 3 Sedan - Two thousand to replace engine oil pan gasket, front struts, and power steering pressure hose? </TITLE>
+<DATE> 2015-04-26 02:36:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I just reached 100,000 miles on my 2008 Mazda 3 sedan, and had a standard service done. I was informed by the service shop that the engine oil pan gasket, front struts, and power steering pressure hose need to be replaced, totaling to approximately $2,000.00.
+
+Is this a realistic estimate? Can anyone suggest an independent mechanic, or a shop without high labor costs in the northern Virginia area? I'll try to purchase the parts myself, and paying to have a local mechanic install everything. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Seeking independent mechanic. Received $2,000 estimate from service center; researching alternatives. </TITLE>
+<DATE> 2015-04-26 02:25:39 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I just reached 100,000 miles on my 2008 Mazda 3 sedan, and had a standard service done. I was informed by the service shop that the engine oil pan gasket, front struts, and power steering pressure hose need to be replaced, totaling to approximately $2,000.00.
+
+NoVA mechanics, is this a realistic estimate? Can anyone suggest an independent mechanic, or a shop without high labor costs in the Fairfax or surrounding area? I'll try to purchase the parts myself, and paying to have a local mechanic install everything.
+
+**Edit**: To answer folks' questions, this was from Ashburn Service   Tire Center. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> TIL, GoldenEye 007 was created by ten developers, eight of whom had never worked on video games before. </TITLE>
+<DATE> 2015-04-13 20:38:37 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> TIL the original plot of Indiana Jones and the Temple of Doom involved a hidden valley inhabited by dinosaurs. </TITLE>
+<DATE> 2015-04-13 05:43:10 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+</INDIVIDUAL>

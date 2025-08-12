@@ -1,0 +1,28 @@
+# Exclude large model files (>100MB)
+*.pth
+*.safetensors
+*.msgpack
+*.pkl
+*.model
+
+# Exclude large data files
+*_w_qwenfeats.csv
+original_data_*.csv
+
+# System files
+.DS_Store
+.idea/
+**/.DS_Store
+
+# Large specific files that were found
+Codes_shared/DL_codes/roberta_add_qwenfea_w_mamba/Qwen3-Reranker-0.6B/model.safetensors
+Codes_shared/DL_codes/roberta_add_qwenfea_w_mamba/saved_models/mymodel_epoch33.pth
+Codes_shared/DL_codes/roberta_w_mamba/roberta-base/model.safetensors
+Codes_shared/DL_codes/roberta_w_mamba/roberta-base/flax_model.msgpack
+Codes_shared/DL_codes/roberta_w_mamba/saved_models/
+Codes_shared/DL_codes/roberta-pretrained/model.safetensors
+Codes_shared/DL_codes/roberta-pretrained/flax_model.msgpack
+Codes_shared/DL_codes/roberta/saved_models/
+Codes_shared/files/original_data_eRisk2019-len512_w_qwenfeats.csv
+Codes_shared/files/original_data_eRisk2018-len512_w_qwenfeats.csv
+Codes_shared/ML_models/models/original_data/vec_size_16/randomforest_eRisk2018-len512.pkl

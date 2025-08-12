@@ -1,0 +1,5 @@
+pred_svm: Accuracy = 0.9516, Precision = 0.3494, Recall = 0.0397, F1-Score = 0.0713
+pred_linear: Accuracy = 0.9487, Precision = 0.2995, Recall = 0.0725, F1-Score = 0.1167
+pred_adaboost: Accuracy = 0.9467, Precision = 0.2422, Recall = 0.0658, F1-Score = 0.1035
+pred_randomforest: Accuracy = 0.9475, Precision = 0.2823, Recall = 0.0797, F1-Score = 0.1243
+pred_our: Accuracy = 0.9836, Precision = 0.7670, Recall = 0.9344, F1-Score = 0.8425

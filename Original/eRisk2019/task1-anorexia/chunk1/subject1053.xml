@@ -1,0 +1,722 @@
+<INDIVIDUAL>
+<ID>subject1053</ID>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-05-02 22:01:29 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thanks for your feedback! I've been working on the AR processing side to improve tracking while keeping it from overheating the battery and draining, which is pretty hard as ARKit needs lots of resources in order to work.
+
+ As for your things,
+
+1- Heavily noted, I will work on the RC controls as some people also mentioned this.
+
+2- The way the heli works right now is not very physics friendly, so attaching things to the heli could make it really unstable. I'm working on a new flying rc physics model, as I'm going to add some new flying things to the game. I'll look into making it attachment friendly. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-05-02 18:43:14 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> It uses the Unity engine with the ARKit plugin. Language was C# </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-05-02 18:38:44 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> That would be pretty cool, I'll look into adding it! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-05-02 18:35:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> It's available worldwide for ARKit compatible devices :) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-05-02 17:52:03 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Actually yes, this game is more of a sandbox - play it your way - game. I give you blocks,toys,rc,etc. And you can do whatever you want with them, and AR gives you lots of freedom as you can scan any surface you want and make it your playground. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-05-02 16:24:24 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I knew this sub was pretty harsh with self-promotion. But I hope you know that not many solo and indie developers have thousands to spend in advertising to compete with millionaire game companies.
+If you had spent months working on something you love, didn't you wish it had some visibility?
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-05-02 16:20:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Hey thanks! It's called Playground AR and it's out for iOS on the [AppStore](https://itunes.apple.com/us/app/playground-ar-physics-sandbox/id1305282341?mt=8) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> I just added drifting to my AR physics sandbox </TITLE>
+<DATE> 2018-05-02 16:13:15 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-05-02 16:07:00 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> new TO-DO task: emu mode </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-05-02 16:03:28 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Actually this is my first game for iOS as a solo developer. 
+
+I was mind blown by ARKit as soon as I saw it in action and decided that I had to do something with it. Ive been making games for some years, but this is my first released project.
+
+For numbers, I can only say that its pretty hard to survive as a solo developer and stand out these days, if you dont have thousands to spend in marketing youll probably pass unnoticed. 
+Watching people play my little game and getting positive feedback is what makes me want to keep making games.
+
+For anyone curious, heres the [AppStore link](https://itunes.apple.com/us/app/playground-ar-physics-sandbox/id1305282341?mt=8)
+
+Edit: English is hard </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-05-02 15:09:00 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> If you have an ARKit compatible device, it's on the [AppStore](https://itunes.apple.com/us/app/playground-ar-physics-sandbox/id1305282341?mt=8) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> I just added drifting to my AR physics sandbox </TITLE>
+<DATE> 2018-05-02 14:40:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-05 19:56:02 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Sant Elm is one of my favorite places in Mallorca, but there are countless places to visit and discover, as I said before, just try to avoid touristic places like Magaluf and Arenal. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-05 19:53:54 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> As others said, It's a little more expensive that the rest of Spain, but in my opinion it's worth it. Lots of places to discover and enjoy nature. Serra de Tramuntana has lots of these places.
+
+ Just make sure to avoid Magaluf, Arenal, and other touristic places. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-04-05 17:38:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Cool, where in Mallorca is this? I'm from there and I've never seen it.
+
+Edit: English is not that easy </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-01 15:39:42 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thank you for your comments guys! 
+
+Right now Im at work but as soon as I can Ill post here the project so you can see how its done, but its mainly particle system and a couple of shaders made with ShaderForge.
+
+Unfortunately I dont have the time to make a tutorial, but you can find some great tutorials for unity vfx on youtube.
+
+EDIT: I uploaded a [Unity Package with the effects](https://drive.google.com/file/d/1VO-keSg-DMG4q_95wketz7d0kNTZMVxI/view?usp=sharing). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-01 12:40:09 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Really cool! For some reason I forgot that blendshapes were a thing, but I guess thats the best way to do it.
+What project is this? Can you show anything else? Looks pretty dope
+
+edit: grammar </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-01 12:14:28 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Oh that could also be, I completely forgot about them </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-01 12:09:45 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> That's sick! How do you achieve the 'bubbles' on the hands? are you actually changing the model of the hands, or are they set by vertex offset on the shader? </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2018-03-01 12:03:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Another view](https://imgur.com/Ha40AmH) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Two quick effects I did in class with my VFX students </TITLE>
+<DATE> 2018-03-01 11:58:15 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-24 23:02:08 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> you can find it on the AppStore, its [Playground AR](https://itunes.apple.com/us/app/playground-ar-physics-sandbox/id1305282341?l=es mt=8) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Christmas are now AR and physics ready! (Playground AR) </TITLE>
+<DATE> 2017-12-24 18:30:00 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-12-07 14:46:48 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yet. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-14 18:12:55 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Some people has told me about this issue on the X, rebooting the phone should make it work. Give it a try. Im working hard on fixing bugs and issues. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-13 20:45:06 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Actually, I did everything on this project, as I saw myself capable of making a game like this. On other projects I've been on I usually do Technical Art, which is UI, VFX, Shaders, lightning, etc.
+For this project I used Unity with the ARKit API, the XCode implementation was really smooth and easy. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-13 19:11:11 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thank you for your kind words! 
+As said on other comment, yes, this is a planned feature amongst some others and many new blocks. 
+I'm already working on the next update and I hope to have it ready soon. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-13 17:59:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Comments like this are what got me into game dev. You can't imagine how happy this makes me feel. 
+
+Thank you for your purchase and I hope you enjoy it as much as I did making it. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-13 17:45:08 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Thank you for your purchase. Yes, you can absolutely do that, you just need to spend some more time scaning the different surfaces. Also the infinite floor toggle will expand the bottom surface so you don't need to scan your entire room :D </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-13 17:32:35 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Well, expensive apps don't sell well on mobile, and my goal was to get as many people as possible to enjoy the game :) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-13 17:25:24 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Right now you can't, but I will add this feature to the priority list.
+For now what you can do is pick up a block and click on the freeze icon, that way you can put wheels and joints. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-13 16:52:09 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> You can't resize objects right now, but it's a planned feature. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-13 16:11:53 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I'm an aspiring technical artist, so I know how to code but I don't see myself as a programmer. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-13 16:02:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> It should be, if Playground AR doesn't work try searching Marc Sureda as you can also search for developer names.
+I'll check what's going on with the search problem. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-13 15:19:58 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> it's Playground AR, [here's the link.](https://itunes.apple.com/app/playground-ar/id1305282341) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-13 14:09:38 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Nope, I used Unity with the ARKit API. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-13 13:56:29 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Well that was fast, I hope you all enjoy the game and help spreading the word.
+I'll probably make another giveaway in a couple of hours, so stay tuned. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-13 13:30:54 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I've been working as a solo developer for my first iOS game for some time now, and it has just been [released on the AppStore](https://itunes.apple.com/app/playground-ar/id1305282341).
+
+~~I'll PM download codes to the 10 first to comment.~~ 
+
+EDIT: Wow that was fast
+
+EDIT2: I'll be giving away some more codes on my [Twitter](https://twitter.com/subject1053) later today.
+
+EDIT3: I've been told that the app doesn't show up on the AppStore search, try searching for Marc Sureda and it should :(
+
+EDIT4: If you download the game and enjoy it, please, please, please, it would be awesome if you could leave a review or a rating on the AppStore, you can't imagine how helpful that is for indie developers like me. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Since I saw ARKit in action I just wanted an AR Physics Sandbox, so I made one. (Giveaway on comments) </TITLE>
+<DATE> 2017-11-13 13:30:33 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-11 12:56:17 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Extra gif](https://imgur.com/RLBtzsF) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-11 10:50:13 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I havent done a lot of research on ARCore yet, but I want to have it on google play as soon as I can. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-11 10:48:14 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Works for iPad Pro or 2017 model, sadly it doesnt work for older models. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-10 23:30:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah, Ive already done some test with chains and complex joints. Probably Ill implement them in the next update. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-10 20:59:45 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Youtube version](https://youtu.be/bHdEz5YyBeQ)
+
+The game runs pretty smooth. 
+As with any AR app, the tracking sometimes fails to catch up with the camera and you get a small glitch/lag, but I have to say ARKit runs surprisingly well, looks like magic. 
+
+For the testing and recording I used an iPhone 6s so with the newer models it should run even better. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-11-10 20:39:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Just to clarify, yes, I want to give my game some visibility, so I hope you understand my self promotion. And no, I wont pay for upvotes.
+
+So, lately I've been working on this for ARKit and it just got [released on the AppStore.](https://itunes.apple.com/app/playground-ar/id1305282341?mt=8)
+
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> After years of unfinished projects, I just released my first game, a physics sandbox using AR. </TITLE>
+<DATE> 2017-11-10 20:33:25 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-09-27 17:00:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Now I know where the term plug-in comes from, what an amazing machine. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-19 20:15:24 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Not right now, I got it to work at very low fps, but I'm making progress. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-19 20:14:02 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> The foam is calculated using the camera [depth buffer](http://imgur.com/a/hBycc), the shader calculates where the water geometry intersects with the surrounding geometry and then I apply noises to that information to achieve the foam effetc. I have no experience with LWJGL, but researching about depth testing should be a good start. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-19 19:38:13 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I made them :) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-19 19:21:48 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> I released it on the [Asset Store](https://www.assetstore.unity3d.com/#!/content/87062) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Procedural stylized water with real time reflections I've been working on </TITLE>
+<DATE> 2017-04-19 18:59:41 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-13 16:42:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This makes me wonder if I should get a Switch or a 4K display. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-13 16:38:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Unicorn canned meat does it for me </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-04-13 16:23:18 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Something weird or confusing.](http://weirdorconfusing.com)  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-03-12 19:58:03 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> always liked pizzas with exotic toppings, so pretty good if you ask me </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-02-27 22:49:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> If everyone though like that we wouldn't have airplanes yet </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Cafe Racer Bike [Vehicles] </TITLE>
+<DATE> 2017-02-04 14:42:54 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2017-01-09 18:08:29 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Found it](https://www.reddit.com/r/EarthPorn/comments/5ezy7m/the_kl%C3%B6ntalersee_switzerland_10661600_by_rodrigo/) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-10-17 15:39:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> So I tweaked the levels on photoshop and found [this](http://imgur.com/WqsKbNG). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-10-13 12:31:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Wow! Have you these available somewhere? 
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-06-15 19:53:23 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> More details, 3d Viewer, and Zbrush matcap in my [Artstation Page](https://www.artstation.com/artwork/3aPWg). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> The Rocket Man - My first character, more in comments. </TITLE>
+<DATE> 2016-06-15 19:52:00 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-05-12 16:46:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Patiently placing planes and using a subsurface shader. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-05-12 11:49:02 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Well it really depends on your conception of lowpoly. The whole set is around 3k polys, so for me it's pretty lowpoly (The last character I made was 50k). If for lowpoly you mean faceted style then it wont be lowpoly at all for you. Anyway I tought it fitted the art style of this sub :) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-05-11 16:10:06 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> More pics and 3D viewer in my [Artstation Page](https://www.artstation.com/artwork/kar5z) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> The Last Monument (OC) (More in comments) </TITLE>
+<DATE> 2016-05-11 16:09:13 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Stock Rey's speeder. </TITLE>
+<DATE> 2016-04-18 23:03:46 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-04-10 20:55:11 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Im going with 7777
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-03-31 14:03:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> That's actually a pretty cool idea, might try in a new version. :) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-03-31 14:02:51 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> You can enable Wireframe render on the interactive 3d viewer. This was mostly made with planes with alpha textures and emmisive maps. :)
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> I tried to make some sci-fi holographic map inspired by The Division UI. (With 3D preview) </TITLE>
+<DATE> 2016-03-30 16:03:20 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-03-25 18:38:41 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> For the low poly model about 2500 polys. For the Zbrush high poly before projecting about 15 mil. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-03-25 00:48:25 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> More [here](https://www.artstation.com/artwork/exeOG). </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Old Carved Revolver </TITLE>
+<DATE> 2016-03-25 00:03:00 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-03-10 12:18:58 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Just wow. As a game developer student this amazes me more than you could think. Foliage has always been my weakness. As other comments, any info about the workflow o useful tips would be awesome.
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2016-02-22 14:15:13 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Low poly environment design I did for college, it's captured in real time in Unreal Engine 4.
+You can see more in my [ArtStation Page](https://www.artstation.com/artwork/dQnx3) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> The Trail by Marc Sureda (Unreal Engine 4) </TITLE>
+<DATE> 2016-02-22 14:13:51 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Do you remember your first time on Duna? Mine was today </TITLE>
+<DATE> 2016-02-03 22:03:49 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-12-09 13:17:49 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Sure, thought they are not yet implemented. Mostly animals to hunt or be hunted. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-12-09 12:05:01 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> "Warning: You have dysentery, pay 99 cents to send you to the closer hospital"
+Nah...
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-12-09 12:00:54 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> At this stage I agree with you that it looks very generic. But we have planned some interesting mechanics and a cool story line to make sure It does not become in "another survival passing by". Also this is our first game so it might take some time to make but we want it fun al polished.
+
+EDIT: Thanks everyone for your comments. As I said, we're a small team of students trying to make our best. The game is aimed to work in mobile platforms. If you want to keep track of our work you can follow us on [Facebook](http://www.facebook.com/gizmogames2014) and [Twitter](http://www.twitter.com/GizmoGames2014) also we made a [small trailer for the game.](https://youtu.be/j1GQOiP1ga4)
+
+EDIT 2: Animations are placeholders for now, he does not walk that way because need to poop.
+
+EDIT 3: Wow frontpage... </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-12-09 11:55:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Don't Starve is our main inspiration for this. Also we are making a Energy system in which the game will track your daily activity (walking, running, etc) and convert that data into energy points to use ingame. Of course you will be able to play without this option but the player will need to rest more often. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-12-09 11:44:27 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> We are game dev students, so yes, this is our first "real" game.
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> A game I'm doing with some friends, this is our 2 months progress. </TITLE>
+<DATE> 2015-12-09 10:37:31 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-12-09 10:36:08 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This.
+And remember that you can also subdivide without smoothing. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> 2 months progress in our mobile survival. </TITLE>
+<DATE> 2015-12-09 10:27:24 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-12-02 00:30:57 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Hey! You were at the Madrid Games Week 2014 in the Playstation Awards boot weren't you? I was in the boot too and really liked your project. I'm very glad for what you have achieved. Good Work!
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-11-15 22:31:58 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> This won't make any change unless the keep doing this every day at every hour until all of them are killed. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-11-15 00:59:17 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Yeah, my thoughts were the same on that piece. As this was a work for college I hadnt enough time to do more. But I'm planning to project these to low poly assets so I can make q small diorama. Thanks for your critics :) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-11-13 12:19:21 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [Plus some character modeling I did some time ago](http://imgur.com/yln4Zi0)
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> First environment assets I made in Zbrush </TITLE>
+<DATE> 2015-11-13 12:14:57 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-09-07 15:04:58 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> So, I've published this game a few months ago ([Web Demo](http://colorstack.webcindario.com/), [Google Play](https://play.google.com/store/apps/details?id=com.sureda.colorstack)). 
+
+It doesn't have many donwloads but I'm not worried about that since its a pretty small game.
+
+
+My question  is, how do games small like this keep people playing them? Many of them don't have different gamemodes or unlocks and yet they seem to be pretty successful on keeping players. Luck? marketing? or there is some this I'm missing here?
+Watching my data, players get bored of my game after unlocking all 3 levels, should I make a totally different game mode?
+
+Edit: format
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Player retention in small games? </TITLE>
+<DATE> 2015-09-07 14:56:11 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> [removed] </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-09-07 12:13:07 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> While I agree optimization should be a priority, it's not as easy as it seems, you can't simply take a month for optimization only as it is a long and continuous task. They are probably already working on it, but as a game in early access they need to keep adding the features they have planned in the road map. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2015-02-09 09:28:04 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Is this from 8-9 hours ago? This shooting could be us. We had just arrived there and some guys followed us and started shooting. We killed them and just when we were going to log off saw this flare coming out of nowhere. Public server though. </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-11-02 13:25:37 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> 26
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-08-08 02:51:36 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Really cool </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-08-07 16:33:56 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Sant Elm, the island in the background is Dragonera. :) </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> Mallorca, Spain. (OC) [3264x2448] </TITLE>
+<DATE> 2014-08-05 21:26:43 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-03-07 03:04:32 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Really looking forward to this! Any info for release date? Great job </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> First Gameplay, being developed by students. </TITLE>
+<DATE> 2014-03-05 19:56:06 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Hi! 
+I want to show you the first early gameplay video of Million Dollar Gangster, a driving game (Crazy Taxi style) set in 1920 where you have to deal with alcohol.
+We are 6 students from Spain and every year we are challenged to make a game from scratch. This is our first project in Unity:
+
+http://youtu.be/YRZ_8w7h6fI
+
+Any comments will be appreciated.
+
+If you want to see more WIP and concepts we are on facebook:
+https://www.facebook.com/gizmogames2014
+
+ </TEXT>
+</WRITING>
+<WRITING>
+<TITLE>   </TITLE>
+<DATE> 2014-02-09 02:42:30 </DATE>
+<INFO> reddit post </INFO>
+<TEXT> Awesome! Must have been a pain in the ass, keep up your work mate! </TEXT>
+</WRITING>
+<WRITING>
+<TITLE> My first gopro video, meet Mallorca </TITLE>
+<DATE> 2013-11-04 00:25:15 </DATE>
+<INFO> reddit post </INFO>
+<TEXT>  </TEXT>
+</WRITING>
+</INDIVIDUAL>
